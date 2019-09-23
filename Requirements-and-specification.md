@@ -1,9 +1,22 @@
-# Project Abstract
+# ASSA (Auto Scheduling & Sharing App)
 
-# Customer
+## Project Abstract
 
-# Competitive Landscape
+## Customer
 
-# User Stories
+## Competitive Landscape
 
-# User Interface Requirements
+## User Stories
+
+> * Feature:[name]
+>   * As a [kind of actor (who)]
+>   * I want to [do some task (what)]
+>   * So that [I can achieve some goal (why)]
+
+* Feature: 
+  * As a SNU student
+  * I want to [do some task (what)]
+  * So that I can share  [I can achieve some goal (why)]
+
+## User Interface Requirements
+
