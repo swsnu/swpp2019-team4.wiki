@@ -23,10 +23,20 @@
 >   * I want to [do some task (what)]
 >   * So that [I can achieve some goal (why)]
 
-* Feature: 
+* Feature: Build a timetable
   * As a SNU student
-  * I want to [do some task (what)]
-  * So that I  [I can achieve some goal (why)]
+  * I want to fill the form and request a timetable
+  * So that I can build a timetable for the next semester
+
+* Feature: Check friend's schedule
+  * As a SNU student
+  * I want to 
+  * So that I 
+
+* Feature: Register friend
+  * As a SNU student
+  * I want to register my friend 
+  * So that I can check my friend's schedule
 
 ## User Interface Requirements
 
