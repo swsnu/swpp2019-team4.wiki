@@ -30,13 +30,13 @@
 
 * Feature: Check friend's schedule
   * As a SNU student
-  * I want to 
-  * So that I 
+  * I want to check my friend's timetable
+  * So that I can refer to my friend's schedule for my schedule making
 
-* Feature: Register friend
+* Feature: Check friend's status
   * As a SNU student
-  * I want to register my friend 
-  * So that I can check my friend's schedule
+  * I want to check my friend's status from friend list
+  * So that I can contact my friends
 
 ## User Interface Requirements
 
