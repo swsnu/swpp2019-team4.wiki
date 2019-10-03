@@ -26,35 +26,253 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
 
 ## User Stories
 
-* List of Features
-  * 선호 스펙으로부터 시간표 생성
-    * 선호 시간대 및 특징(학점 수, 주 n회 등) 설정
-    * 과목의 선호도 (반드시 수강할 과목, 수강하지 않을 과목, 그 외) 설정
-  * 친구 등록
-  * 친구 리스트 및 현재 상태 확인
-  * 친구 시간표 조회
 
----
+Case. Signing up ASSA
+Feature: Sign-up ASSA website
+Actors: SNU students
+Precondition: The user has to be not registered yet.
+Trigger: User clicks the sign-up button
+Scenario: 
+The page shows a form that gets ID, password, password confirmation and E-mail.
+The user fills the form and submits.
+The user gets a verification mail.
+The user gets into the link to verify the account.
+Exceptions:
+The user does not fill out all fields and submit them.
+The user puts an ID that already exists.
+The user puts a password confirmation that does not match with password.
+Acceptance Test
+Given the user has fill out all forms appropriately
+When the user clicks on the submit button
+Then the user should see verification mail from their E-mail
 
-> * Feature:[name]
->   * As a [kind of actor (who)]
->   * I want to [do some task (what)]
->   * So that [I can achieve some goal (why)]
+Case. Log-in ASSA
+Feature: Log-in ASSA website
+Precondition: The user has to be registered.
+Trigger: Enter ASSA log-in page
+Scenario:
+The page shows a form that gets id, password
+The user fills the form and submits
+Exceptions:
+The user log-in with wrong email or password
+Acceptance Test
+Given the user who is not logged in on the login page
+When the user fill out forms email and pw and clicks on login button
+Then user go to main page
 
-* Feature: Build a timetable
-  * As a SNU student
-  * I want to fill the form and request a timetable
-  * So that I can build a timetable for the next semester
 
-* Feature: Check friend's schedule
-  * As a SNU student
-  * I want to check my friend's timetable
-  * So that I can refer to my friend's schedule for my schedule making
+Case. Updating personal information
+Feature: Update personal information
+Precondition: The user has to be logged in.
+Trigger: The user clicks the setting button.
+Scenario:
+The page shows a form that gets the user’s department, grade, new password, and current password.
+The user fills the form and submits it.
+Exceptions:
+The user fills invalid information.
+The user fills the wrong current password.
+Acceptance Test
+Given the user who logged in on main page
+When the user clicked setting tab
+Then the user go to setting page
 
-* Feature: Check friend's status
-  * As a SNU student
-  * I want to check my friend's status from friend list
-  * So that I can contact my friends
+Case. Checking specific timetable
+Feature: Checking specific timetable
+Precondition: The user has to be logged in.
+Trigger: The user clicks the timetable management button.
+Scenario
+The page shows the large main timetable and list of timetables. 
+The user selects a timetable that he/she wants from the list.
+The page shows the selected timetable.
+Acceptance Test
+Given the user who logged in on the timetable page
+When the user clicked specific timetable label
+Then the specific timetable shown
+
+Case. Checking friends’ status
+Feature: Checking friends’ status
+Precondition: The user has to be logged in and positioned at the main Page and has at least one friend.
+Trigger: The use clicks the main page button.
+Scenario:
+The page shows friends’ list and status.
+Acceptance Test
+Given the user who logged in and has at least one friend 
+When the user clicked the main page button
+Then the page shows friends’ list and status
+
+Case. Checking a friend requests
+Feature: Checking a friend requests what user sent or received
+Precondition: The user has to be logged in.
+Trigger: The user clicks on the friend request button.
+Scenario:
+The page shows a list of sent and received requests.
+Exceptions
+Another user has sent/cancelled the request when the user is watching the page.
+Acceptance Test
+Given the user has logged in
+When the user clicks on the friend request button
+Then the page shows a list of sent and received requests
+
+Case. Sending a friend request
+Feature: Sending a friend request
+Precondition: The user has to be logged in and positioned at the friend request page.
+Trigger: User clicks the friend request button.
+Scenario: 
+The page shows a list of sent and received requests.
+The user fills the form with ID
+The user clicks the request send button.
+Exceptions:
+The user submits an invalid ID.
+The user sends a friend request to who already is a friend or already got a friend request.
+Acceptance Test
+Given the used has logged in and positioned at the friend request page
+When the user fill the form with ID and clicks the request send button
+Then a friend request is sended to corresponding ID
+
+Case. Accept a friend request
+Feature: Accept a friend request
+Precondition: The user has to be logged in and positioned at the friend request page.
+Trigger: User clicks the friend accept button.
+Scenario:
+The page shows a list of sent and received requests.
+At the list, there is another user’s ID that requests the user as a friend.
+The user clicks the accept button next to ID.
+The ID is removed from the list and added to the friend list.
+Exceptions:
+Another user has cancelled the request when the user is about to accept the request.
+Acceptance Test
+Given the user is at the friend request page
+When the user clicks on the friend accept button
+Then new user is added to the friend list
+
+Case. Checking friends’ timetable from main page
+Feature: Checking friends’ timetable
+Precondition: The user has to be logged in.
+Trigger: The user clicks the main page button.
+Scenario:
+The user finds a friend from the friends list.
+The user clicks the friend’s name
+Exceptions:
+The user is trying to view the timetable of a withdrawn user.
+Acceptance Test
+Given the user has logged in and the user is in the main page
+When the user finds a friend from the friends list and click the friend’s name
+Then the user can check friends’ timetable
+
+Case. Checking friends’ timetable from friends page
+Feature: Checking friends’ timetable
+Precondition: The user has to be logged in.
+Trigger: The user clicks the ‘friends’ button.
+Scenario:
+The user finds a friend from the friends list.
+The user clicks the friend’s name
+Exceptions:
+The user is trying to view the timetable of a withdrawn user.
+Acceptance Test
+Given the user has logged in and the user is in the friends page
+When the user finds a friend from the friends list and click the friend’s name
+Then the user can check friends’ timetable
+
+Case. Deleting the timetable
+Feature: Deleting the timetable
+Precondition: At least two timetable exist && User is logged-in && User is in timetable management page
+Trigger: User clicks ‘delete’ button of the timetable
+Scenario:
+User selects a timetable to be deleted
+User clicks ‘delete’ button of the timetable
+The timetable is deleted from user’s timetable list 
+Exceptions:
+Only one timetable exists and the user tries to delete it
+Acceptance Test
+Given the user logged in who has at least timetable and at timetable management page
+When user clicks delete button of the timetable
+Then the timetable is deleted from user’s timetable list
+
+Case. Creating an empty timetable
+Feature: Creating an empty timetable
+Precondition: No more than 99 timetable exist && User is logged-in && User is in timetable management page
+Trigger: User clicks the ‘Add’ button
+Scenario:
+User clicks the ‘add’ button
+New empty timetable added to user’s timetable list
+Exceptions:
+The user clicks the ‘Add’ button and has 100 timetables on the list.
+Acceptance Test
+Given the user has less than 100 timetables
+When the user clicks the ‘Add’ button
+Then empty timetable is created and added to timetable list
+
+Case. Adding specific subjects to the timetable
+Feature:  Adding specific subject to the timetable
+Precondition: The user has to be logged in.
+Trigger: The user clicks on the timetable management button.
+Scenario:
+The user searches subject what he/she wants to add.
+The page shows the subjects that matches the criteria.
+The user clicks on the subject block.
+The subject is added to the timetable. 
+Exceptions:
+The user tries to add overlapping subjects.
+The user tries to add a subject that already exists.
+The user tries to add over limited credit
+Acceptance Test
+Given the user who is logged in is on the timetable page 
+When the user searches subject and clicks the add button
+Then the course is added to the timetable
+
+Case. Get timetable recommendations
+Feature: User gets recommended timetables
+Precondition: User is making timetable and user is logged-in
+Trigger: User clicks the ‘timetable recommendation’ button
+Scenario:
+User redirects to timetable recommendation page
+User inputs requirements on timetable recommendation page
+User gets recommended timetable
+Acceptance Test
+Given the user who is logged in on timetable recommendation page
+When the user clicked the timetable recommendation button and inputs specifications
+Then the user can get recommended timetable
+
+Case. Save recommended timetables
+Feature: Save recommended timetables
+Precondition: Timetable recommendation is done. Also, user has to be logged-in and in recommendation page.
+Trigger: Click the ‘Save’ button
+Scenario:
+After timetable recommendation, user choose timetables to be saved
+Timetables are added to user’s timetable list
+Exception:
+When user tries to save more than 100 timetables including the timetables in the list
+Acceptance Test
+Given the timetable recommendation is done
+When the user click the ‘save’ button of some recommended timetables
+Then selected timetables are added to timetable list.
+
+Case. Set a timetable as main timetable
+Feature: Choose one timetable and make it as main timetable
+Precondition: User has made some timetables. Also, user has to be logged-in and user is in timetable management page
+Trigger: Click the ‘Select as main’ button
+Scenario:
+User’s timetables are listed and each timetable has ‘select as main’ button
+User Click ‘select as main’ button of the timetable
+The timetable set to main timetable and will be shown on the main page
+Exceptions:
+Make the main timetable as the main timetable
+Acceptance Test
+Given the user has some timetables
+When the user select a timetable to be a main timetable
+Then that timetable becomes a main timetable and can see on the main page
+
+Case. Log-out ASSA
+Feature: Log-out ASSA website
+Precondition: The user has to be logged in.
+Trigger: User clicks the logout button
+Scenario:
+User clicks the logout button
+User is logged out and return to login page
+Acceptance Test
+Given the user has logged in
+When user click the log out button
+Then the user gets logged out and redirect to login page
 
 ## User Interface Requirements
 
