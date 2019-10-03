@@ -27,24 +27,24 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
 ## User Stories
 
 
-* Case. Signing up ASSA
+* Case 1. Signing up ASSA
   * Feature: Sign-up ASSA website
-Actors: SNU students
-Precondition: The user has to be not registered yet.
-Trigger: User clicks the sign-up button
-Scenario: 
-The page shows a form that gets ID, password, password confirmation and E-mail.
-The user fills the form and submits.
-The user gets a verification mail.
-The user gets into the link to verify the account.
-Exceptions:
-The user does not fill out all fields and submit them.
-The user puts an ID that already exists.
-The user puts a password confirmation that does not match with password.
-Acceptance Test
-Given the user has fill out all forms appropriately
-When the user clicks on the submit button
-Then the user should see verification mail from their E-mail
+  * Actors: SNU students
+  * Precondition: The user has to be not registered yet.
+  * Trigger: User clicks the sign-up button
+  * Scenario: 
+    * The page shows a form that gets ID, password, password confirmation and E-mail.
+    * The user fills the form and submits.
+    * The user gets a verification mail.
+    * The user gets into the link to verify the account.
+  * Exceptions:
+    * The user does not fill out all fields and submit them.
+    * The user puts an ID that already exists.
+    * The user puts a password confirmation that does not match with password.
+  * Acceptance Test
+    * Given the user has fill out all forms appropriately
+    * When the user clicks on the submit button
+    * Then the user should see verification mail from their E-mail
 
 Case. Log-in ASSA
 Feature: Log-in ASSA website
