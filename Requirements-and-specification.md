@@ -27,7 +27,7 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
 ## User Stories
 
 
-Case. Signing up ASSA
+* Case. Signing up ASSA
 Feature: Sign-up ASSA website
 Actors: SNU students
 Precondition: The user has to be not registered yet.
