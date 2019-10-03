@@ -46,118 +46,117 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
     * When the user clicks on the submit button
     * Then the user should see verification mail from their E-mail
 
-Case. Log-in ASSA
-Feature: Log-in ASSA website
-Precondition: The user has to be registered.
-Trigger: Enter ASSA log-in page
-Scenario:
-The page shows a form that gets id, password
-The user fills the form and submits
-Exceptions:
-The user log-in with wrong email or password
-Acceptance Test
-Given the user who is not logged in on the login page
-When the user fill out forms email and pw and clicks on login button
-Then user go to main page
+* Case 2. Log-in ASSA
+  * Feature: Log-in ASSA website
+  * Precondition: The user has to be registered.
+  * Trigger: Enter ASSA log-in page
+  * Scenario:
+    * The page shows a form that gets id, password
+    * The user fills the form and submits
+  * Exceptions:
+    * The user log-in with wrong email or password
+  * Acceptance Test
+    * Given the user who is not logged in on the login page
+    * When the user fill out forms email and pw and clicks on login button
+    * Then user go to main page
 
 
-Case. Updating personal information
-Feature: Update personal information
-Precondition: The user has to be logged in.
-Trigger: The user clicks the setting button.
-Scenario:
-The page shows a form that gets the user’s department, grade, new password, and current password.
-The user fills the form and submits it.
-Exceptions:
-The user fills invalid information.
-The user fills the wrong current password.
-Acceptance Test
-Given the user who logged in on main page
-When the user clicked setting tab
-Then the user go to setting page
+* Case 3. Updating personal information
+  * Feature: Update personal information
+  * Precondition: The user has to be logged in.
+  * Trigger: The user clicks the setting button.
+  * Scenario:
+    * The page shows a form that gets the user’s department, grade, new password, and current password.
+    * The user fills the form and submits it.
+  * Exceptions:
+    * The user fills invalid information.
+    * The user fills the wrong current password.
+  * Acceptance Test
+    * Given the user who logged in on main page
+    * When the user clicked setting tab
+    * Then the user go to setting page
 
-Case. Checking specific timetable
-Feature: Checking specific timetable
-Precondition: The user has to be logged in.
-Trigger: The user clicks the timetable management button.
-Scenario
-The page shows the large main timetable and list of timetables. 
-The user selects a timetable that he/she wants from the list.
-The page shows the selected timetable.
-Acceptance Test
-Given the user who logged in on the timetable page
-When the user clicked specific timetable label
-Then the specific timetable shown
+* Case 4. Checking specific timetable
+  * Feature: Checking specific timetable
+  * Precondition: The user has to be logged in.
+  * Trigger: The user clicks the timetable management button.
+  * Scenario
+    * The page shows the large main timetable and list of timetables. 
+    * The user selects a timetable that he/she wants from the list.
+    * The page shows the selected timetable.
+  * Acceptance Test
+    * Given the user who logged in on the timetable page
+    * When the user clicked specific timetable label
+    * Then the specific timetable shown
+* Case 5. Checking friends’ status
+  * Feature: Checking friends’ status
+  * Precondition: The user has to be logged in and positioned at the main Page and has at least one friend.
+  * Trigger: The use clicks the main page button.
+  * Scenario:
+    * The page shows friends’ list and status.
+  * Acceptance Test
+    * Given the user who logged in and has at least one friend 
+    * When the user clicked the main page button
+    * Then the page shows friends’ list and status
 
-Case. Checking friends’ status
-Feature: Checking friends’ status
-Precondition: The user has to be logged in and positioned at the main Page and has at least one friend.
-Trigger: The use clicks the main page button.
-Scenario:
-The page shows friends’ list and status.
-Acceptance Test
-Given the user who logged in and has at least one friend 
-When the user clicked the main page button
-Then the page shows friends’ list and status
+* Case 6 . Checking a friend requests
+  * Feature: Checking a friend requests what user sent or received
+  * Precondition: The user has to be logged in.
+  * Trigger: The user clicks on the friend request button.
+  * Scenario:
+    * The page shows a list of sent and received requests.
+  * Exceptions
+    * Another user has sent/cancelled the request when the user is watching the page.
+  * Acceptance Test
+    * Given the user has logged in
+    * When the user clicks on the friend request button
+    * Then the page shows a list of sent and received requests
 
-Case. Checking a friend requests
-Feature: Checking a friend requests what user sent or received
-Precondition: The user has to be logged in.
-Trigger: The user clicks on the friend request button.
-Scenario:
-The page shows a list of sent and received requests.
-Exceptions
-Another user has sent/cancelled the request when the user is watching the page.
-Acceptance Test
-Given the user has logged in
-When the user clicks on the friend request button
-Then the page shows a list of sent and received requests
+* Case 7. Sending a friend request
+  * Feature: Sending a friend request
+  * Precondition: The user has to be logged in and positioned at the friend request page.
+  * Trigger: User clicks the friend request button.
+  * Scenario: 
+    * The page shows a list of sent and received requests.
+    * The user fills the form with ID
+    * The user clicks the request send button.
+  * Exceptions:
+    * The user submits an invalid ID.
+    * The user sends a friend request to who already is a friend or already got a friend request.
+  * Acceptance Test
+    * Given the used has logged in and positioned at the friend request page
+    * When the user fill the form with ID and clicks the request send button
+    * Then a friend request is sended to corresponding ID
 
-Case. Sending a friend request
-Feature: Sending a friend request
-Precondition: The user has to be logged in and positioned at the friend request page.
-Trigger: User clicks the friend request button.
-Scenario: 
-The page shows a list of sent and received requests.
-The user fills the form with ID
-The user clicks the request send button.
-Exceptions:
-The user submits an invalid ID.
-The user sends a friend request to who already is a friend or already got a friend request.
-Acceptance Test
-Given the used has logged in and positioned at the friend request page
-When the user fill the form with ID and clicks the request send button
-Then a friend request is sended to corresponding ID
+* Case. Accept a friend request
+  * Feature: Accept a friend request
+  * Precondition: The user has to be logged in and positioned at the friend request page.
+  * Trigger: User clicks the friend accept button.
+  * Scenario:
+    * The page shows a list of sent and received requests.
+    * At the list, there is another user’s ID that requests the user as a friend.
+    * The user clicks the accept button next to ID.
+    * The ID is removed from the list and added to the friend list.
+  * Exceptions:
+    * Another user has cancelled the request when the user is about to accept the request.
+  * Acceptance Test
+    * Given the user is at the friend request page
+    * When the user clicks on the friend accept button
+    * Then new user is added to the friend list
 
-Case. Accept a friend request
-Feature: Accept a friend request
-Precondition: The user has to be logged in and positioned at the friend request page.
-Trigger: User clicks the friend accept button.
-Scenario:
-The page shows a list of sent and received requests.
-At the list, there is another user’s ID that requests the user as a friend.
-The user clicks the accept button next to ID.
-The ID is removed from the list and added to the friend list.
-Exceptions:
-Another user has cancelled the request when the user is about to accept the request.
-Acceptance Test
-Given the user is at the friend request page
-When the user clicks on the friend accept button
-Then new user is added to the friend list
-
-Case. Checking friends’ timetable from main page
-Feature: Checking friends’ timetable
-Precondition: The user has to be logged in.
-Trigger: The user clicks the main page button.
-Scenario:
-The user finds a friend from the friends list.
-The user clicks the friend’s name
-Exceptions:
-The user is trying to view the timetable of a withdrawn user.
-Acceptance Test
-Given the user has logged in and the user is in the main page
-When the user finds a friend from the friends list and click the friend’s name
-Then the user can check friends’ timetable
+* Case. Checking friends’ timetable from main page
+  * Feature: Checking friends’ timetable
+  * Precondition: The user has to be logged in.
+  * Trigger: The user clicks the main page button.
+  * Scenario:
+    * The user finds a friend from the friends list.
+    * The user clicks the friend’s name
+  * Exceptions:
+    * The user is trying to view the timetable of a withdrawn user.
+  * Acceptance Test
+    * Given the user has logged in and the user is in the main page
+    * When the user finds a friend from the friends list and click the friend’s name
+    * Then the user can check friends’ timetable
 
 Case. Checking friends’ timetable from friends page
 Feature: Checking friends’ timetable
