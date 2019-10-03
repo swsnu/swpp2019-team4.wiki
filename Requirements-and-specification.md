@@ -32,12 +32,12 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Actors: SNU students
   * Precondition: The user has to be not registered yet.
   * Trigger: User clicks the sign-up button
-  * Scenario: 
+  * Scenario
     * The page shows a form that gets ID, password, password confirmation and E-mail.
     * The user fills the form and submits.
     * The user gets a verification mail.
     * The user gets into the link to verify the account.
-  * Exceptions:
+  * Exceptions
     * The user does not fill out all fields and submit them.
     * The user puts an ID that already exists.
     * The user puts a password confirmation that does not match with password.
@@ -50,10 +50,10 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature: Log-in ASSA website
   * Precondition: The user has to be registered.
   * Trigger: Enter ASSA log-in page
-  * Scenario:
+  * Scenario
     * The page shows a form that gets id, password
     * The user fills the form and submits
-  * Exceptions:
+  * Exceptions
     * The user log-in with wrong email or password
   * Acceptance Test
     * Given the user who is not logged in on the login page
@@ -65,10 +65,10 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature: Update personal information
   * Precondition: The user has to be logged in.
   * Trigger: The user clicks the setting button.
-  * Scenario:
+  * Scenario
     * The page shows a form that gets the user’s department, grade, new password, and current password.
     * The user fills the form and submits it.
-  * Exceptions:
+  * Exceptions
     * The user fills invalid information.
     * The user fills the wrong current password.
   * Acceptance Test
@@ -92,7 +92,7 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature: Checking friends’ status
   * Precondition: The user has to be logged in and positioned at the main Page and has at least one friend.
   * Trigger: The use clicks the main page button.
-  * Scenario:
+  * Scenario
     * The page shows friends’ list and status.
   * Acceptance Test
     * Given the user who logged in and has at least one friend 
@@ -103,7 +103,7 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature: Checking a friend requests what user sent or received
   * Precondition: The user has to be logged in.
   * Trigger: The user clicks on the friend request button.
-  * Scenario:
+  * Scenario
     * The page shows a list of sent and received requests.
   * Exceptions
     * Another user has sent/cancelled the request when the user is watching the page.
@@ -116,11 +116,11 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature: Sending a friend request
   * Precondition: The user has to be logged in and positioned at the friend request page.
   * Trigger: User clicks the friend request button.
-  * Scenario: 
+  * Scenario
     * The page shows a list of sent and received requests.
     * The user fills the form with ID
     * The user clicks the request send button.
-  * Exceptions:
+  * Exceptions
     * The user submits an invalid ID.
     * The user sends a friend request to who already is a friend or already got a friend request.
   * Acceptance Test
@@ -132,12 +132,12 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature: Accept a friend request
   * Precondition: The user has to be logged in and positioned at the friend request page.
   * Trigger: User clicks the friend accept button.
-  * Scenario:
+  * Scenario
     * The page shows a list of sent and received requests.
     * At the list, there is another user’s ID that requests the user as a friend.
     * The user clicks the accept button next to ID.
     * The ID is removed from the list and added to the friend list.
-  * Exceptions:
+  * Exceptions
     * Another user has cancelled the request when the user is about to accept the request.
   * Acceptance Test
     * Given the user is at the friend request page
@@ -148,10 +148,10 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature: Checking friends’ timetable
   * Precondition: The user has to be logged in.
   * Trigger: The user clicks the main page button.
-  * Scenario:
+  * Scenario
     * The user finds a friend from the friends list.
     * The user clicks the friend’s name
-  * Exceptions:
+  * Exceptions
     * The user is trying to view the timetable of a withdrawn user.
   * Acceptance Test
     * Given the user has logged in and the user is in the main page
@@ -162,10 +162,10 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature: Checking friends’ timetable
   * Precondition: The user has to be logged in.
   * Trigger: The user clicks the ‘friends’ button.
-  * Scenario:
+  * Scenario
     * The user finds a friend from the friends list.
     * The user clicks the friend’s name
-  * Exceptions:
+  * Exceptions
     * The user is trying to view the timetable of a withdrawn user.
   * Acceptance Test
     * Given the user has logged in and the user is in the friends page
@@ -176,11 +176,11 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature: Deleting the timetable
   * Precondition: At least two timetable exist && User is logged-in && User is in timetable management page
   * Trigger: User clicks ‘delete’ button of the timetable
-  * Scenario:
+  * Scenario
     * User selects a timetable to be deleted
     * User clicks ‘delete’ button of the timetable
     * The timetable is deleted from user’s timetable list 
-  * Exceptions:
+  * Exceptions
     * Only one timetable exists and the user tries to delete it
   * Acceptance Test
     * Given the user logged in who has at least timetable and at timetable management page
@@ -191,10 +191,10 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature: Creating an empty timetable
   * Precondition: No more than 99 timetable exist && User is logged-in && User is in timetable management page
   * Trigger: User clicks the ‘Add’ button
-  * Scenario:
+  * Scenario
     * User clicks the ‘add’ button
     * New empty timetable added to user’s timetable list
-  * Exceptions:
+  * Exceptions
     * The user clicks the ‘Add’ button and has 100 timetables on the list.
   * Acceptance Test
     * Given the user has less than 100 timetables
@@ -205,12 +205,12 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature:  Adding specific subject to the timetable
   * Precondition: The user has to be logged in.
   * Trigger: The user clicks on the timetable management button.
-  * Scenario:
+  * Scenario
     * The user searches subject what he/she wants to add.
     * The page shows the subjects that matches the criteria.
     * The user clicks on the subject block.
     * The subject is added to the timetable. 
-  * Exceptions:
+  * Exceptions
     * The user tries to add overlapping subjects.
     * The user tries to add a subject that already exists.
     * The user tries to add over limited credit
@@ -223,7 +223,7 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature: User gets recommended timetables
   * Precondition: User is making timetable and user is logged-in
   * Trigger: User clicks the ‘timetable recommendation’ button
-  * Scenario:
+  * Scenario
     * User redirects to timetable recommendation page
     * User inputs requirements on timetable recommendation page
     * User gets recommended timetable
@@ -236,10 +236,10 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature: Save recommended timetables
   * Precondition: Timetable recommendation is done. Also, user has to be logged-in and in recommendation page.
   * Trigger: Click the ‘Save’ button
-  * Scenario:
+  * Scenario
     * After timetable recommendation, user choose timetables to be saved
     * Timetables are added to user’s timetable list
-  * Exception:
+  * Exception
     * When user tries to save more than 100 timetables including the timetables in the list
   * Acceptance Test
     * Given the timetable recommendation is done
@@ -250,11 +250,11 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature: Choose one timetable and make it as main timetable
   * Precondition: User has made some timetables. Also, user has to be logged-in and user is in timetable management page
   * Trigger: Click the ‘Select as main’ button
-  * Scenario:
+  * Scenario
     * User’s timetables are listed and each timetable has ‘select as main’ button
     * User Click ‘select as main’ button of the timetable
     * The timetable set to main timetable and will be shown on the main page
-  * Exceptions:
+  * Exceptions
     * Make the main timetable as the main timetable
   * Acceptance Test
     * Given the user has some timetables
@@ -265,7 +265,7 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
   * Feature: Log-out ASSA website
   * Precondition: The user has to be logged in.
   * Trigger: User clicks the logout button
-  * Scenario:
+  * Scenario
     * User clicks the logout button
     * User is logged out and return to login page
   * Acceptance Test
