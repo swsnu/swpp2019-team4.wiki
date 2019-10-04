@@ -10,9 +10,8 @@ A system that recommends optimal timetables can help many university students wh
 
 ## Customer
 
-시간표를 추천받고 만든 시간표를 동기들과 공유해서 모임을 가지고 싶은 대학생
-
-시간표를 대략적으로 채워넣고 나머지 부분에서 추천받고 싶은 대학생이나, 완전히 새로운 시간표를 추천받고 싶은 대학생이 사용할 수 있다. 그리고 공강 시간에 같이 모임을 가지기 위해서 친구들의 상태를 바로바로 확인하려는 목적으로 사용할 수 있다. 
+In general, any university student can be a potential customer of this system. More specifically, 
+our main target customers will be university students who want to fill classes smartly in their timetables, or who want to check their friends' status right away so that they can meet together.
 
 ## Competitive Landscape
 
