@@ -2,7 +2,7 @@
 
 Requirement and Specification Document
 
-05/10/2019
+05/10/2019, version 1.0
 
 ## Project Abstract
 
