@@ -282,3 +282,4 @@ In **SNULife Class+**, you can see how many subjects people rated. People's grad
 
 ## User Interface Requirements
 
+![](https://raw.githubusercontent.com/swsnu/swpp2019-team4/master/UIDesign.png)
