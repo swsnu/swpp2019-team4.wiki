@@ -1,5 +1,9 @@
 # ASSA (Auto Scheduling & Sharing App)
 
+Requirement and Specification Document
+
+05/10/2019
+
 ## Project Abstract
 
 A system that recommends optimal timetables can help many university students who struggle with making a timetable. The students can save some time because they only need to consider the small number of good timetables recommended by the system instead of considering a large number of combinations. The system can also provide a suitable combination that the user may not have thought of.
@@ -7,6 +11,10 @@ A system that recommends optimal timetables can help many university students wh
  A system that shares timetables also has some advantages, too. In the early stage of organizing your timetable, we can use the timetable shared by other students to build a better timetable. After constructing the timetable, we can use the timetable information of close friends to search for friends to have lunch with or find friends to play with.
 
  Therefore, we want to create a useful service that can recommend suitable timetables to users and can help users to share the timetable with others. Our timetable recommendation part will contain a user interface that allows users to construct their own timetable and a recommendation tool that makes optimal timetables that satisfies the user specification. Our timetable sharing part will allow you to manage your friends list, and keeps track of your friends' timetables and current status.
+
+## Document Revision History
+
+Rev 1.0 2019-10-05 - initial version
 
 ## Customer
 
