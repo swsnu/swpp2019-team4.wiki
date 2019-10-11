@@ -1,9 +1,9 @@
-# Document Revision History
+## Document Revision History
 
-# System Architecture
+## System Architecture
 
-# Design Details
+## Design Details
 
-# Implementation Plan
+## Implementation Plan
 
-# Testing Plan
+## Testing Plan
