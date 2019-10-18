@@ -6,6 +6,7 @@ Design and Planning Document
 ## Design Details
 ### Model
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Model.png)
+This image shows a ERD(Entity Relation Diagram) of the model. For each entity, primary and foreign keys are on the left, fields are on the middle and types are on the right.
 ### View
 #### UI / UX
 1. Login Page
