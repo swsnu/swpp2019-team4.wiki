@@ -64,15 +64,28 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
     - After the user inputs required information, recommended timetables made by machine learning will be shown in this page.
     -User can save recommended timetables to his/her own timetable list.
 
-#### Components & Containers
+#### Frontend Design
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Components%26Container.png)
 
 ### Action
 
-### API
-
-/user
-/api/
+### Backend Design
+|Model|API|GET|POST|PUT|DELETE|PATCH
+|-----|---|---|----|---|------|-----|
+|user|/signup|X|Create new user|X|X|X|
+|user|/signin|X|Log-in ASSA and get user id|X|X|X|
+|user|/signout|Log-out ASSA|X|X|X|X|
+|user|/verify/:token|Verify and activate account|X|X|X|X|
+|user|/user|Get a user information|X|Change personal user data|X|X|
+|user_relationship|/user/friend|Get information of user's friends|X|X|X|X|
+|user_relationship|/user/friend/:id|Get a friends detailed information|Accept a new friend|X|Delete a friend|X|
+|user_relationship|/user/friend/request|Get request list|Accept a new request|X|Delete a request|X|
+|user_time_preference|/pref/time|Get a user's time preference|X|Change user's time preference|X|X|
+|user_course_preference|/pref/course|Get a user's course preference|X|Change user's course preference|X|X|
+|timetable|/timetable|Get all of user's timetables|Create new timetable|X|X|X|
+|timetable|/timetable/main|Get main timetable|X|Change main timetable|X|X|
+|timetable|/timetable/:id|Get specific timetable|X|Change specific timetable|X|X|
+|course|/course|Get courses that meet criteria|X|X|X|X|
 
 ### Dispatcher
 
