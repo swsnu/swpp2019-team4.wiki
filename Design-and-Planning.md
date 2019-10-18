@@ -68,6 +68,83 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Components%26Container.png)
 
 ### Action
+* postSignUp (user)
+    * Action Creator called when new user tries to sign up
+    * Send information of new user (email, password, username, grade, department)
+    * Get sign up status
+* postSignIn (user)
+    * Action Creator called when user tries to sign in
+    * Send login information of user (email, password)
+    * Get sign in status and session cookie
+* getSignOut ()
+    * Action Creator called when user tries to sign out
+    * Get sign out status
+* postVerify (token)
+    * Action Creator called in email verification
+    * Send verification token to backend
+    * Backend checks if some user’s token matches with token received from frontend
+    * If the token is matched successfully, make the user’s activation status true
+    * Get account verify status (receive true when the match was successful)
+* getUser ()
+    * Action Creator called to get current user’s information
+    * Get current user’s information (who is currently logged in)
+* putUser (user)
+    * Action Creator called to modify current user’s information
+    * Send current user’s modified information
+* getUserFriend ()
+    * Action Creator called to get current user’s friends
+    * Get current user’s friend list
+* getUserFriendId (id)
+    * Action Creator called to get specific friend’s information of current user
+    * Get the information of :id if :id is friend with current user
+* postUserFriendId (id)
+    * Action Creator called to add new friend of current user
+    * Add friend relation of :id and current user in backend if :id is a valid user id
+* deleteUserFriendId (id)
+    * Action Creator called to delete a friend of current user
+    * Delete friend relation if :id and current user in backend if :id is current user’s friend
+* getUserFriendRequest ()
+    * Action Creator called to get friend request list of current user
+    * Get current user’s friend request list
+* postUserFriendRequest (id)
+    * Action Creator called to add new friend request to current user
+    * Add friend request from :id to current user in backend if :id is a valid user id
+* deleteUserFriendRequest (id)
+    * Action Creator called to delete a friend request to current user
+    * Delete friend request from :id to current user in backend if :id sent a friend request
+* getPrefTime ()
+    * Action Creator called to get current user’s time preference
+    * Get current user’s preferred / unpreferred time list
+* putPrefTime (time)
+    * Action Creator called to modify current user’s time preference
+    * Send current user’s modified preferred / unpreferred time list
+* getPrefCourse ()
+    * Action Creator called to get current user’s course preference
+    * Get current user’s preferred / unpreferred course list
+* putPrefCourse (course)
+    * Action Creator called to modify current user’s course preference
+    * Send current user’s modified preferred / unpreferred course list
+* getTimetable () 
+    * Action Creator called to get current user’s timetables
+    * Get current user’s all timetables as list
+* postTimetable ()
+    * Action Creator called to add new timetable to current user
+    * Add an empty timetable to current user in backend
+* getMainTimetable ()
+    * Action Creator called to get current user’s main timetable
+    * Get current user’s main timetable
+* putMainTimetable (timetable)
+    * Action Creator called to change current user’s main timetable
+    * Send current user’s new main timetable, and apply it at backend
+* getTimetableId (id)
+    * Action Creator called to get current user’s specific timetable (specified with :id)
+    * Get timetable which has id of :id if current user owns :id
+* putTimetableId (id, timetable)
+    * Action Creator called to change current user’s specific timetable
+    * Send timetable and change timetable :id to received timetable in backend
+* getCourse (criteria)
+    * Action Creator called to search courses which meet criteria (required in search function)
+    * Get courses which meet criteria as list
 
 ### Reducer
 * SessionReducer
@@ -87,9 +164,6 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
     * provides logged-in user’s friend list
     * provides logged-in user’s request list
     * provides friends’ information
-
-
-STATE, ACTION.TYPE + ACTION.SOMETHING => NEXT_STATE
 
 ### Backend API
 |Model|API|GET|POST|PUT|DELETE|PATCH
