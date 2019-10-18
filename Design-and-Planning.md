@@ -65,14 +65,14 @@ Design and Planning Document
 #### Components
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Components%26Container.png)
 
-### ACTION
+### Action
 
 ### API
 
 /user
 /api/
 
-### DISPATCHER
+### Dispatcher
 
 STATE, ACTION.TYPE + ACTION.SOMETHING => NEXT_STATE
 
