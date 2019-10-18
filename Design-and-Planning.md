@@ -2,10 +2,10 @@
 Design and Planning Document
 18/10/2019, version 1.0
 ## System Architecture
-![](https://github.com/swsnu/swpp2019-team4/blob/master/System%20Architecture.png)
+![](https://github.com/swsnu/swpp2019-team4/blob/master/image/System%20Architecture.png)
 ## Design Details
 ### Model
-![](https://github.com/swsnu/swpp2019-team4/blob/master/Model.png)
+![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Model.png)
 ### View
 1. Login Page
     - User will log-in on this page.
@@ -67,7 +67,7 @@ Design and Planning Document
 /api/
 
 [VIEW]
-
+![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Components%26Container.png)
 UI / UX 이용하기
 
 [DISPATCHER]
@@ -78,10 +78,10 @@ STATE, ACTION.TYPE + ACTION.SOMETHING => NEXT_STATE
 
 |Page|Feature|Difficulties|Time(days)|Sprints|Requirements|Assignee|
 |--|-------|--|----------|-------|------------|--------|
-|Login|Signing up ASSA|2|2|3|Find out how to verify email|정재윤|
-|Login|Log-in ASSA|1|1|3||김영찬|
-|Login|Log-out ASSA|1|2|3,4,5||김현수|
-|Main|Checking specific timetable|2|2|3|Requires DB of SNU courses|김현수, 김영찬|
+|Login|Signing up ASSA|2|2|3|Find out how to verify email|김현수|
+|Login|Log-in ASSA|1|1|3||정재윤|
+|Login|Log-out ASSA|1|2|3,4,5||김영찬|
+|Main|Checking specific timetable|2|2|3|Requires DB of SNU courses|구준서|
 |Timetable-management|Creating an empty timetable|2|2|3|Find out how to verify email|구준서|
 |Timetable-management|Deleting the timetable|1|1|3||구준서|
 |Timetable-management|Adding specific subjects to the timetable|1|2|3||김영찬, 김현수|
