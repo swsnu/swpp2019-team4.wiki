@@ -62,7 +62,7 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
     - There are two pages which get information from users, and there is a page which make timetable for user
     - This page will get ‘time that user doesn’t want to have classes’, ‘minimum, maximum credits that user want to take’, ‘courses that user wants to take’, ‘course that user doesn’t want to take’.
     - After the user inputs required information, recommended timetables made by machine learning will be shown in this page.
-    -User can save recommended timetables to his/her own timetable list.
+    - User can save recommended timetables to his/her own timetable list.
 
 #### Component
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Components%26Container.png)
@@ -96,20 +96,21 @@ STATE, ACTION.TYPE + ACTION.SOMETHING => NEXT_STATE
 |Page|Feature|Difficulties|Time(days)|Sprints|Requirements|Assignee|
 |--|-------|--|----------|-------|------------|--------|
 |Login|Signing up ASSA|2|2|3|Find out how to verify email|김현수|
-|Login|Log-in ASSA|1|1|3||정재윤|
+|Login|Log-in ASSA|2|1|2||정재윤|
 |Login|Log-out ASSA|1|2|3,4,5||김영찬|
-|Main|Checking specific timetable|2|2|3|Requires DB of SNU courses|구준서|
-|Timetable-management|Creating an empty timetable|2|2|3|Find out how to verify email|구준서|
-|Timetable-management|Deleting the timetable|1|1|3||구준서|
+|Main|Show timetable and friend list|2|1|2,3||구준서|
+|Timetable-management|Checking specific timetable|2|2|3|Requires DB of SNU courses|구준서|
+|Timetable-management|Creating an empty timetable|2|2|3||김현수|
+|Timetable-management|Deleting the timetable|1|1|3||정재윤|
 |Timetable-management|Adding specific subjects to the timetable|1|2|3||김영찬, 김현수|
 |Timetable-management|Set a timetable as main timetable|1|1|3||정재윤|
 |Timetable-recommendation|Get timetable recommendations|3|4|5|Requires ML implementation|전부|
 |Timetable-recommendation|Save recommended timetables|1|1|5||김영찬|
 |Friend-request|Checking a friend request|1|1|4||김영찬|
-|Friend-request|Sending a friend request|1|1|4||정재윤|
+|Friend-request|Sending a friend request|1|1|4||구준서|
 |Friend-request|Accept a friend request|1|1|4||정재윤|
 |Friend-request|Checking friend's status|1|1|4||김현수|
-|CSS|beautiful|1|12|3-5||전부|
+|CSS|Make view beautiful|1|12|3-5||전부|
 
 
 ## Testing Plan
