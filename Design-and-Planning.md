@@ -84,7 +84,7 @@ STATE, ACTION.TYPE + ACTION.SOMETHING => NEXT_STATE
 |Timetable-management|Creating an empty timetable|2|2|3|Find out how to verify email|구준서|
 |Timetable-management|Deleting the timetable|1|1|3||구준서|
 |Timetable-management|Adding specific subjects to the timetable|1|2|3||김영찬, 김현수|
-|8|Set a timetable as main timetable|1|1|3||정재윤|
+|Timetable-management|Set a timetable as main timetable|1|1|3||정재윤|
 |Timetable-recommendation|Get timetable recommendations|3|4|5|Requires ML implementation|전부|
 |Timetable-recommendation|Save recommended timetables|1|1|5||김영찬|
 |Friend-request|Checking a friend request|1|1|4||김영찬|
