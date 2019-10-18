@@ -69,7 +69,25 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
 
 ### Action
 
-### Dispatcher
+### Reducer
+* SessionReducer
+    * manage l
+* UserReducer
+    * manages user’s account information
+    * provides user logged-in information
+    * provides logged-in user’s information
+    * provides users’ list
+* TimeTableReducer
+    * manages user’s timetable information
+    * provides logged-in user’s timetable list 
+    * provides timetable’s information
+    * provides course’s information
+* FriendReducer
+    * manages user’s friend information
+    * provides logged-in user’s friend list
+    * provides logged-in user’s request list
+    * provides friends’ information
+
 
 STATE, ACTION.TYPE + ACTION.SOMETHING => NEXT_STATE
 
