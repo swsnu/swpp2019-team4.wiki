@@ -7,6 +7,7 @@ Design and Planning Document
 ### Model
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Model.png)
 ### View
+#### UI / UX
 1. Login Page
     - User will log-in on this page.
     - There are two input fields(id-input, password-input) and two buttons(login-button, signup-button).
@@ -61,16 +62,15 @@ Design and Planning Document
     - After the user inputs required information, recommended timetables made by machine learning will be shown in this page.
     -User can save recommended timetables to his/her own timetable list.
 
+#### Components
+![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Components%26Container.png)
+
 ### ACTION
 
 ### API
 
 /user
 /api/
-
-### VIEW
-![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Components%26Container.png)
-UI / UX 이용하기
 
 ### DISPATCHER
 
