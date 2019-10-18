@@ -64,12 +64,16 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
     - After the user inputs required information, recommended timetables made by machine learning will be shown in this page.
     -User can save recommended timetables to his/her own timetable list.
 
-#### Frontend Design
+#### Component
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Components%26Container.png)
 
 ### Action
 
-### Backend Design
+### Dispatcher
+
+STATE, ACTION.TYPE + ACTION.SOMETHING => NEXT_STATE
+
+### Backend API
 |Model|API|GET|POST|PUT|DELETE|PATCH
 |-----|---|---|----|---|------|-----|
 |user|/signup|X|Create new user|X|X|X|
@@ -86,10 +90,6 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
 |timetable|/timetable/main|Get main timetable|X|Change main timetable|X|X|
 |timetable|/timetable/:id|Get specific timetable|X|Change specific timetable|X|X|
 |course|/course|Get courses that meet criteria|X|X|X|X|
-
-### Dispatcher
-
-STATE, ACTION.TYPE + ACTION.SOMETHING => NEXT_STATE
 
 ## Implementation Plan
 
