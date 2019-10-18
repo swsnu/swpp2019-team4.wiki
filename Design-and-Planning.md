@@ -56,9 +56,10 @@ Design and Planning Document
     - if the user clicks timetable-recommend-button, then user navigate to Timetable Recommendation Page.
 9. Timetable Recommendation Page
     - User can receive timetable recommendation by setting some information.
-    - There are many pages which get information from users, and there is a page which make timetable for user.
-    - 아 쓸거 겁내 많아서 못 쓰겠다 그리고 대표설정 어디서 하지.
-    - \(‘∇’\) (/’∇’)/(둠칫둠칫)
+    - There are two pages which get information from users, and there is a page which make timetable for user
+    - This page will get ‘time that user doesn’t want to have classes’, ‘minimum, maximum credits that user want to take’, ‘courses that user wants to take’, ‘course that user doesn’t want to take’.
+    - After the user inputs required information, recommended timetables made by machine learning will be shown in this page.
+    -User can save recommended timetables to his/her own timetable list.
 [ACTION]
 
 [API]
