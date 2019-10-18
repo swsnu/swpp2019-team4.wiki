@@ -1,5 +1,6 @@
 ## Document Revision History
-
+Design and Planning Document
+18/10/2019, version 1.0
 ## System Architecture
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/System%20Architecture.png)
 ## Design Details
