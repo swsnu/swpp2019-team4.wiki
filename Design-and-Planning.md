@@ -60,18 +60,19 @@ Design and Planning Document
     - This page will get ‘time that user doesn’t want to have classes’, ‘minimum, maximum credits that user want to take’, ‘courses that user wants to take’, ‘course that user doesn’t want to take’.
     - After the user inputs required information, recommended timetables made by machine learning will be shown in this page.
     -User can save recommended timetables to his/her own timetable list.
-[ACTION]
 
-[API]
+### ACTION
+
+### API
 
 /user
 /api/
 
-[VIEW]
+### VIEW
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Components%26Container.png)
 UI / UX 이용하기
 
-[DISPATCHER]
+### DISPATCHER
 
 STATE, ACTION.TYPE + ACTION.SOMETHING => NEXT_STATE
 
