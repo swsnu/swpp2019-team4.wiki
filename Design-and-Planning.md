@@ -64,7 +64,7 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
     - After the user inputs required information, recommended timetables made by machine learning will be shown in this page.
     -User can save recommended timetables to his/her own timetable list.
 
-#### Components
+#### Components & Containers
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Components%26Container.png)
 
 ### Action
