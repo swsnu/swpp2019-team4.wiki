@@ -113,3 +113,12 @@ STATE, ACTION.TYPE + ACTION.SOMETHING => NEXT_STATE
 
 
 ## Testing Plan
+
+### Unit testing
+Every unit of frontend (action creator, reducer, component, container) will be tested with jest and enzyme. Backend Django part will be tested with Python unit testing tool. We will manage our code coverage above 70% in any case.
+
+### Functional testing
+Every APIs will be covered in functional testing. The tools for functional testing will be same with unit testing - frontend part will be tested with jest / enzyme, backend part will be tested with Python unit testing tool. Functional testing would be started when every implementation and unit testing is done. It will be done by following user stories written in our requirement and specification document. 
+
+### Integration testing
+We will use travis CI for integration test.
