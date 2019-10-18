@@ -1,6 +1,8 @@
 ## Document Revision History
 
 ## System Architecture
+그림 하나 넣자아
+## Design Details
 ### Model
 ### View
 1. Login Page
@@ -55,59 +57,6 @@
     - There are many pages which get information from users, and there is a page which make timetable for user.
     - 아 쓸거 겁내 많아서 못 쓰겠다 그리고 대표설정 어디서 하지.
     - \(‘∇’\) (/’∇’)/(둠칫둠칫)
-
-
-## Design Details
-
-[STORE]
-
-* 유저
-  * ID
-  * Password (Hash)
-  * Email
-  * 이름
-  * 학년
-  * 학과
-  * 대표 시간표 ID
-  * 시간표 ID list
-  * 친구 (유저 ID list)
-  * 친구 요청 보낸 유저 (유저 ID list)
-  * 친구 요청 받은 유저 (유저 ID list)
-  * 로그인 여부
-  * 이메일 인증 여부
-
-  /* recommendation */
-  * 선호 과목 (강의 ID list)
-  * 불호 과목 (강의 ID list)
-  * 선호 시간 list
-  * 수업 일수
-  * 최소 학점
-  * 최대 학점
-
-* 시간표
-  * ID
-  * 학기
-  * 시간표 이름
-  * 강의 (강의 ID list)
-
-* 강의
-  * ID
-  * 학기
-  * 강의명
-  * 교수
-  * 색상
-  * 시간 list
-  * 학점
-  * 분류
-  * 강좌번호
-  * 분반번호
-  * 비고
-
-* 강의 검색 결과 (management page) (강의 ID list)
-* 강의 검색 결과 (recommendation page) (강의 ID list)
-
-* 시간표 제작(추천) 결과 (시간표 ID list)
-
 [ACTION]
 
 [API]
@@ -124,5 +73,24 @@ UI / UX 이용하기
 STATE, ACTION.TYPE + ACTION.SOMETHING => NEXT_STATE
 
 ## Implementation Plan
+
+|No|Feature|Time(days)|Sprints|Requirements|Assignee|
+|--|-------|----------|-------|------------|--------|
+|1|Signing up ASSA|2|3|Find out how to verify email|정재윤|
+|2|Log-in ASSA|1|3||김영찬|
+|3|Log-out ASSA|2|3,4,5||김현수|
+|4|Checking specific timetable|2|3|Requires DB of SNU courses|김현수, 김영찬|
+|5|Creating an empty timetable|2|3|Find out how to verify email|구준서|
+|6|Deleting the timetable|1|3||구준서|
+|7|Adding specific subjects to the timetable|2|3||김영찬, 김현수|
+|8|Set a timetable as main timetable|1|3||정재윤|
+|9|Get timetable recommendations|4|5|Requires ML implementation|젠부|
+|10|Save recommended timetables|1|5||김영찬|
+|11|Checking a friend request|1|4||김영찬|
+|12|Sending a friend request|1|4||정재윤|
+|13|Accept a friend request|1|4||정재윤|
+|14|Checking friend's status|1|4||김현수|
+|15|CSS|24|3-5||전부|
+
 
 ## Testing Plan
