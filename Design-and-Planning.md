@@ -74,23 +74,23 @@ STATE, ACTION.TYPE + ACTION.SOMETHING => NEXT_STATE
 
 ## Implementation Plan
 
-|No|Feature|Time(days)|Sprints|Requirements|Assignee|
-|--|-------|----------|-------|------------|--------|
-|1|Signing up ASSA|2|3|Find out how to verify email|정재윤|
-|2|Log-in ASSA|1|3||김영찬|
-|3|Log-out ASSA|2|3,4,5||김현수|
-|4|Checking specific timetable|2|3|Requires DB of SNU courses|김현수, 김영찬|
-|5|Creating an empty timetable|2|3|Find out how to verify email|구준서|
-|6|Deleting the timetable|1|3||구준서|
-|7|Adding specific subjects to the timetable|2|3||김영찬, 김현수|
-|8|Set a timetable as main timetable|1|3||정재윤|
-|9|Get timetable recommendations|4|5|Requires ML implementation|젠부|
-|10|Save recommended timetables|1|5||김영찬|
-|11|Checking a friend request|1|4||김영찬|
-|12|Sending a friend request|1|4||정재윤|
-|13|Accept a friend request|1|4||정재윤|
-|14|Checking friend's status|1|4||김현수|
-|15|CSS|24|3-5||전부|
+|Page|Feature|Difficulties|Time(days)|Sprints|Requirements|Assignee|
+|--|-------|--|----------|-------|------------|--------|
+|Login|Signing up ASSA|2|2|3|Find out how to verify email|정재윤|
+|Login|Log-in ASSA|1|1|3||김영찬|
+|Login|Log-out ASSA|1|2|3,4,5||김현수|
+|Main|Checking specific timetable|2|2|3|Requires DB of SNU courses|김현수, 김영찬|
+|Timetable-management|Creating an empty timetable|2|2|3|Find out how to verify email|구준서|
+|Timetable-management|Deleting the timetable|1|1|3||구준서|
+|Timetable-management|Adding specific subjects to the timetable|1|2|3||김영찬, 김현수|
+|8|Set a timetable as main timetable|1|1|3||정재윤|
+|Timetable-recommendation|Get timetable recommendations|3|4|5|Requires ML implementation|젠부|
+|Timetable-recommendation|Save recommended timetables|1|1|5||김영찬|
+|Friend-request|Checking a friend request|1|1|4||김영찬|
+|Friend-request|Sending a friend request|1|1|4||정재윤|
+|Friend-request|Accept a friend request|1|1|4||정재윤|
+|Friend-request|Checking friend's status|1|1|4||김현수|
+|CSS|beautiful|1|12|3-5||전부|
 
 
 ## Testing Plan
