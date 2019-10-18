@@ -1,9 +1,10 @@
 ## Document Revision History
 
 ## System Architecture
-그림 하나 넣자아
+![](https://github.com/swsnu/swpp2019-team4/blob/master/System%20Architecture.png)
 ## Design Details
 ### Model
+![](https://github.com/swsnu/swpp2019-team4/blob/master/Model.png)
 ### View
 1. Login Page
     - User will log-in on this page.
