@@ -67,7 +67,7 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
 
 ### Container & Component
 
-This diagram only presents the **containers and components that have been implemented so far or will be implemented in the near future.** As development progresses, updates will be continued.
+This diagram only presents the **containers and components that have been implemented so far or will be implemented in the near future. As development progresses, updates will be continued.**
 
 ![](https://github.com/swsnu/swpp2019-team4/blob/image/image/Container-Component.png)
 
