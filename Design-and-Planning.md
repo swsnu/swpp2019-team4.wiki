@@ -199,7 +199,7 @@ This diagram only presents the **containers and components that have been implem
 |user_course_preference|/pref/course|Get a user's course preference|X|Change user's course preference|X|X|
 |timetable|/timetable|Get all of user's timetables|Create new timetable|X|X|X|
 |timetable|/timetable/main|Get main timetable|X|Change main timetable|X|X|
-|timetable|/timetable/:id|Get specific timetable|X|Change specific timetable|X|X|
+|timetable|/timetable/:id|Get specific timetable|X|Change specific timetable|Delete specific timetable|X|
 |course|/course|Get courses that meet criteria|X|X|X|X|
 
 ## Implementation Plan
