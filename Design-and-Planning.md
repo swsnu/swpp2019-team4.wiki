@@ -69,15 +69,15 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Components%26Container.png)
 
 ### Action
-* postSignUp (user)
+* postSignup (user)
     * Action Creator called when new user tries to sign up
     * Send information of new user (email, password, username, grade, department)
     * Get sign up status
-* postSignIn (user)
+* postSignin (user)
     * Action Creator called when user tries to sign in
     * Send login information of user (email, password)
     * Get sign in status and session cookie
-* getSignOut ()
+* getSignout ()
     * Action Creator called when user tries to sign out
     * Get sign out status
 * postVerify (token)
@@ -148,8 +148,7 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
     * Get courses which meet criteria as list
 
 ### Reducer
-* SessionReducer
-    * manage l
+
 * UserReducer
     * manages user’s account information
     * provides user logged-in information
