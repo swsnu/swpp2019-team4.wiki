@@ -197,9 +197,9 @@ This diagram only presents the **containers and components that have been implem
 |user_relationship|/user/friend/request|Get request list|Accept a new request|X|Delete a request|X|
 |user_time_preference|/pref/time|Get a user's time preference|X|Change user's time preference|X|X|
 |user_course_preference|/pref/course|Get a user's course preference|X|Change user's course preference|X|X|
-|timetable|/timetable|Get all of user's timetables|Create new timetable|X|X|X|
-|timetable|/timetable/main|Get main timetable|X|Change main timetable|X|X|
+|timetable|/timetable|Get all of user's timetables|Create a new timetable|X|X|X|
 |timetable|/timetable/:id|Get specific timetable|X|Change specific timetable|Delete specific timetable|X|
+|course|/timetable/:id/course|Get courses of specific timetable|X|X|X|X|
 |course|/course|Get courses that meet criteria|X|X|X|X|
 
 ## Implementation Plan
