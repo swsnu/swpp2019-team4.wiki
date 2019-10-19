@@ -65,8 +65,24 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
     - After the user inputs required information, recommended timetables made by machine learning will be shown in this page.
     - User can save recommended timetables to his/her own timetable list.
 
-#### Component
+### Container & Component
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Components%26Container.png)
+
+#### Container
+
+* Login : can login or sign up
+  * componentDidMount() : Get user information from the server when the render begins.
+  * handleLogin() : Handle login status when the signin button was pressed
+* Main : shows important information such as main timetable, friends’ status, etc.
+  * componentDidMount() : Get user information from the server when the render begins
+  * handleLogout() : Logout when the signin button when the signout button was pressed
+
+#### Component
+
+* TimeTableView : shows a timetable of user or user’s friend.
+* MainPageFriendListView : shows a friend list from the main page.
+* Topbar : shows a top bar of main page, timetable management page and friend list page.
+
 
 ### Action
 * postSignup (user)
