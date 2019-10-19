@@ -3,6 +3,7 @@ Design and Planning Document
 18/10/2019, version 1.0
 ## System Architecture
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/System%20Architecture.png)
+Above architecture show generalization of the entire system. There are 4 components for frontend, dispatcher, store, action creators, and views, and 1 component for backend, Model. Frontend and Backend will communicate with API.
 ## Design Details
 ### Model
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/Model.png)
