@@ -201,6 +201,7 @@ This diagram only presents the **containers and components that have been implem
 |timetable|/timetable/:id|Get specific timetable|X|Change specific timetable|Delete specific timetable|X|
 |course|/timetable/:id/course|Get courses of specific timetable|X|X|X|X|
 |course|/course|Get courses that meet criteria|X|X|X|X|
+|course|/course/:id|Get a course|X|X|X|X|
 
 ## Implementation Plan
 
