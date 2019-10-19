@@ -202,7 +202,7 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
 |Friend-request|Sending a friend request|1|1|4||구준서|
 |Friend-request|Accept a friend request|1|1|4||정재윤|
 |Friend-request|Checking friend's status|1|1|4||김현수|
-|CSS|Make view beautiful|1|12|3-5||전부|
+|CSS|Make view beautiful|1|4|3-5||전부|
 
 
 ## Testing Plan
