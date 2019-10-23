@@ -49,7 +49,7 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
     - There are five input fields(department-input, grade-input, current-password-input, password-input, confirm-password-input) and one button(change-button).
     - If the user inputs changed personal information and clicks change-button, user’s personal information is changed to a new one.
 8. Timetable Management Page
-    - User can create timetable, edit timetable, delete timetable, search courses, see my timetables.
+    - User can create timetable, edit timetable, delete timetable, search courses, see and rename timetables. 
     - There are one table(time-table), three list(time table selector, course selector, current courses), one input(course-search-input), one selector(semester selector), and six button(timetable-recommend-button, course-search-button, search-result-button, current-courses-button, delete-current-timetable-button, create-empty-timetable-button)
     - if the user inputs course information to course-search-input and clicks course-search-button, searched courses appear at course-selector list and when user clicks valid course, then the course inserted to current timetable.
     - if the user clicks timetable at time-table-selector, then time-table table change to clicked timetable.
@@ -58,6 +58,7 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
     - if the user clicks delete-current-timetable-button and timetable is more than two, then current timetable is deleted and shows next timetable. if representative timetable has deleted then next timetable becomes representative timetable.
     - if the user clicks course-search-button, then user can see searched courses.
     - if the user clicks timetable-recommend-button, then user navigate to Timetable Recommendation Page.
+    - if the user clicks timetable-title, then user can edit name of the timetable.
 9. Timetable Recommendation Page
     - User can receive timetable recommendation by setting some information.
     - There are two pages which get information from users, and there is a page which make timetable for user
