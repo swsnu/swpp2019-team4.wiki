@@ -1,6 +1,7 @@
 ## Document Revision History
 Design and Planning Document
 18/10/2019, version 1.0
+31/10/2019, version 1.1
 ## System Architecture
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/System%20Architecture.png)
 Above architecture show generalization of the entire system. There are 4 components for frontend, dispatcher, store, action creators, and views, and 1 component for backend, Model. Frontend and Backend will communicate with API.
@@ -203,6 +204,7 @@ This diagram only presents the **containers and components that have been implem
 |course|/timetable/:id/course|Get courses of specific timetable|X|X|X|X|
 |course|/course|Get courses that meet criteria|X|X|X|X|
 |course|/course/:id|Get a course|X|X|X|X|
+|course|/course/:id/time|Get a course time|X|X|X|X|
 
 ## Implementation Plan
 
