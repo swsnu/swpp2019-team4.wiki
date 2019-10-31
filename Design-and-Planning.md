@@ -188,10 +188,10 @@ This diagram only presents the **containers and components that have been implem
 ### Backend API
 |Model|API|GET|POST|PUT|DELETE|PATCH
 |-----|---|---|----|---|------|-----|
-|user|/signup|X|Create new user|X|X|X|
+|user|/signup|X|Create new user and send verification email|X|X|X|
 |user|/signin|X|Log-in ASSA and get user id|X|X|X|
 |user|/signout|Log-out ASSA|X|X|X|X|
-|user|/verify/:token|Verify and activate account|X|X|X|X|
+|user|/verify/:uid/:token|Verify and activate account|X|X|X|X|
 |user|/user|Get a user information|X|Change personal user data|X|X|
 |user_relationship|/user/friend|Get information of user's friends|X|X|X|X|
 |user_relationship|/user/friend/:id|Get a friends detailed information|Accept a new friend|X|Delete a friend|X|
