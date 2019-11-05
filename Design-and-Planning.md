@@ -195,8 +195,8 @@ This diagram only presents the **containers and components that have been implem
 |user|/verify/:uid/:token|Verify and activate account|X|X|X|X|
 |user|/user|Get a user information|X|Change personal user data|X|X|
 |user_relationship|/user/friend|Get information of user's friends and friend requests|X|X|X|X|
-|user_relationship|/user/friend/:id|X|Accept a new friend|X|Delete a friend|X|
-|user_relationship|/user/search|X|Get a user's information from email address|X|X|X|
+|user_relationship|/user/friend/:id|X|Accept (or send) friend request|X|Delete a friend|X|
+|user_relationship|/user/friend/search|X|Friend reqeust from email address|X|X|X|
 |user_time_preference|/pref/time|Get a user's time preference|X|Change user's time preference|X|X|
 |user_course_preference|/pref/course|Get a user's course preference|X|Change user's course preference|X|X|
 |timetable|/timetable|Get all of user's timetables|Create a new timetable|X|X|X|
