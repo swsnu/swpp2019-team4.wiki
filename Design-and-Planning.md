@@ -219,12 +219,15 @@ This diagram only presents the **containers and components that have been implem
 * getRatedCourse (start, end, searchValues)
     * Action Creator called to get rated courses from user about recommendation
     * Get rated courses in user in backend
-* getRatedCourse (start, end, searchValues)
+* getUnratedCourse (start, end, searchValues)
     * Action Creator called to get rated courses from user about recommendation
     * Get rated courses in user in backend
-* getRatedCourse (start, end, searchValues)
-    * Action Creator called to get rated courses from user about recommendation
-    * Get rated courses in user in backend
+* setRatedCourse (start, end, searchValues)
+    * Action Creator called to set rated courses from user about recommendation
+    * change rated courses in user in backend
+* setUnratedCourse (start, end, searchValues)
+    * Action Creator called to set rated courses from user about recommendation
+    * change rated courses in user in backend
 
 ### Reducer
 
