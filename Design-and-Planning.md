@@ -76,18 +76,136 @@ This diagram only presents the **containers and components that have been implem
 
 #### Container
 
+* Account : can change user's information likes name or department or etc.
+  * componentDidMount() : 
+  * componentWillUnmount() : 
+  * handleLogout() : 
+  * toggleModal() : 
+  * handleChange(infos) : 
+* CourseDetail : shows information about specific course
+  * componentDidMount() : 
+  * shouldComponentUpdate(nextProps) : 
+  * setPosition(index) : 
+  * setToProps(props) : 
+  * handlePosition(building, index) : 
+  * appendTime() : 
+  * deleteTime() : 
+  * handleWeekday(index, value) : 
+  * handleTime() : 
+  * handleColor() : 
+  * updateCourse() : 
+  * postCustom() : 
+  * validcheck() : 
+* CourseMap : shows google map about specific course
+  * shouldComponentUpdate(nextProps) : 
+  * searchBuilding() : 
+  * updateCenter() : 
+  * reset() : 
+* Datetime : 
+  * componentDidMount() : 
+  * componentWillUnmount() : 
+  * shouldComponentUpdate(nextProps) : 
+  * clickListener() : 
+  * toggleDropdown() : 
+  * handleChange(str) : 
+  * handleBlur() : 
+  * changeHour(value) : 
+  * changeMinute(value) : 
+* CustomCourse : can post custom course with informations about courses filled in 
+  * resetState() : 
+  * postCustom() : 
+  * appendTime() : 
+  * deleteTime() : 
+  * handleWeekday() : 
+  * handleTime() : 
+* Friend : 
+  * componentDidMount() : 
+  * componentWillUnmount() : 
+  * handleLogout() : 
+  * handleTimetable() : 
+  * handleDeleteFriend() : 
+  * enterKey(event) : 
+  * handleSearch() : 
 * Login : can login or sign up
   * componentDidMount() : Get user information from the server when the render begins.
+  * componentWillUnmount() : 
   * handleLogin() : Handle login status when the signin button was pressed
+  * goToSignup() : 
+  * enterKey() : 
 * Main : shows important information such as main timetable, friends’ status, etc.
   * componentDidMount() : Get user information from the server when the render begins
+  * gotoFriend(id) : 
   * handleLogout() : Logout when the signin button when the signout button was pressed
+* SignUp : can sign up with with informations filled in
+  * componentDidMount() : 
+  * handleSignup(infos) : 
+  * goToLogin() : 
+* TimetableManagement : shows informations about timetables and can modify timetable with searched courses or modify courses in timetable
+  * componentDidMount() : 
+  * componentWillUnmount() : 
+  * handleLogout() : 
+  * postCourse(id) : 
+  * deleteCourse(id) : 
+  * deleteTimetable(id) : 
+  * show(id, title) : 
+  * createEmptyTimetable() : 
+  * showCoursesInSearch() : 
+  * showCoursesInTimetable() : 
+  * search() : 
+  * editTimetableTitle(title) : 
+  * enterKey() : 
+  * handleMouseEnter(course) : 
+  * handleMouseLeave(course) : 
+  * searchOnChange(event, type) : 
+  * onSearchToggle() : 
+  * scrollHandler(scrollTop) : 
+  * openCourseDetail(course) : 
+* RecommendConstraint : 
+  * handleDaysPerWeek(value) : 
+  * handleCreditMin(value) : 
+  * handleCreditMax(value) : 
+  * handleMajorMin(value) : 
+  * handleMajorMax(value) : 
+* RecommendCourse : 
+  * componentDidMount() : 
+  * segmentToString(weekday, startTime) : 
+  * scrollHandler(scrollTop) : 
+  * onSearchToggle() : 
+  * changeTab(tab) : 
+  * courseElement(course) : 
+  * searchOnChange(event, type) : 
+  * search() : 
+  * enterKey() : 
+* RecommendResult : 
+  * componentDidMount() : 
+  * changeview(newcourses) : 
+  * onClickSave() : 
+* RecommendTime : 
+  * componentDidMount() : 
+  * componentWillUnmount() : 
+  * mouseDownListener(event) : 
+  * mouseUpListener() : 
+  * handleColor(index) : 
+  * handleFill(xIndex, yIndex, force) : 
+* TimetableRecommend : 
+  * componentDidMount() : 
+  * handleLogout() : 
+  * handleValid(value) : 
+  * handleTimePref(value) : 
+  * movePage(offset) : 
+* Verify : 
+  * componentDidMount() : 
+  * componentWillUnmount() : 
+  * gotoLogin() : 
 
 #### Component
 
+* FrontBar : 
+* MainPageFriendView : shows a friend list from the main page.
+* SearchBar : 
 * TimeTableView : shows a timetable of user or user’s friend.
-* MainPageFriendListView : shows a friend list from the main page.
-* Topbar : shows a top bar of main page, timetable management page and friend list page.
+* TopBar : shows a top bar of main page, timetable management page and friend list page.
+* CourseElement : 
 
 
 ### Action
