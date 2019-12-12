@@ -2,6 +2,7 @@
 Design and Planning Document
 18/10/2019, version 1.0
 31/10/2019, version 1.1
+13/12/2019, version 1.2
 ## System Architecture
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/System%20Architecture.png)
 Above architecture show generalization of the entire system. There are 4 components for frontend, dispatcher, store, action creators, and views, and 1 component for backend, Model. Frontend and Backend will communicate with API.
@@ -211,7 +212,19 @@ This diagram only presents the **containers and components that have been implem
     * Add temporary course to timetable in frontend
 * deleteCourseTemp (course)
     * Action Creator called to delete temporary course to user's timetable
-    * delete temporary course to timetable in frontend
+    * Delete temporary course to timetable in frontend
+* putTimePref (table)
+    * Action Creator called to put timepref about recommendation to user
+    * Change time preferences in user in backend
+* getRatedCourse (start, end, searchValues)
+    * Action Creator called to get rated courses from user about recommendation
+    * Get rated courses in user in backend
+* getRatedCourse (start, end, searchValues)
+    * Action Creator called to get rated courses from user about recommendation
+    * Get rated courses in user in backend
+* getRatedCourse (start, end, searchValues)
+    * Action Creator called to get rated courses from user about recommendation
+    * Get rated courses in user in backend
 
 ### Reducer
 
@@ -278,11 +291,11 @@ This diagram only presents the **containers and components that have been implem
 |Timetable-management|Set a timetable as main timetable|1|1|3||정재윤|
 |Timetable-recommendation|Get timetable recommendations|3|4|5|Requires ML implementation|전부|
 |Timetable-recommendation|Save recommended timetables|1|1|5||김영찬|
-|Friend-request|Checking a friend request|1|1|4||김영찬|
-|Friend-request|Sending a friend request|1|1|4||구준서|
+|Friend-request|Checking a friend request|1|1|4||정재윤|
+|Friend-request|Sending a friend request|1|1|4||정재윤|
 |Friend-request|Accept a friend request|1|1|4||정재윤|
-|Friend-request|Checking friend's status|1|1|4||김현수|
-|CSS|Make view beautiful|1|4|3-5||전부|
+|Friend-request|Checking friend's status|1|1|4||정재윤|
+|CSS|Make view beautiful|1|4|3-5||정재윤|
 
 
 ## Testing Plan
