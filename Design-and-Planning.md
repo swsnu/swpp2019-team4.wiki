@@ -202,11 +202,19 @@ This diagram only presents the **containers and components that have been implem
 |timetable|/timetable|Get all of user's timetables|Create a new timetable|X|X|X|
 |timetable|/timetable/:id|Get specific timetable|X|Change specific timetable|Delete specific timetable|X|
 |timetable|/timetable/:id/course|X|Add new course to timetable|X|X|X|
+|timetable|/timetable/:id/customCourse|X|Add new custom course to timetable|X|X|X|
 |timetable|/timetable/main/:id|X|Change main timetable|X|X|X|
+|custom_course|/customCourse/:id|X|X|Change custom course|Delete custom course|X|
 |course|/timetable/:id/course|Get courses of specific timetable|X|X|X|X|
 |course|/course|Get courses that meet criteria|X|X|X|X|
-|course|/course/:id|Get a course|X|X|X|X|
-|course|/course/:id/time|Get a course time|X|X|X|X|
+|building|/building|Get buildings that meet criteria|X|X|X|X|
+||||||||
+||||||||
+||||||||
+||||||||
+||||||||
+||||||||
+||||||||
 
 ## Implementation Plan
 
