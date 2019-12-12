@@ -101,7 +101,7 @@ This diagram only presents the **containers and components that have been implem
 * getSignout ()
     * Action Creator called when user tries to sign out
     * Get sign out status
-* postVerify (token)
+* getVerify (token)
     * Action Creator called in email verification
     * Send verification token to backend
     * Backend checks if some user’s token matches with token received from frontend
@@ -113,25 +113,28 @@ This diagram only presents the **containers and components that have been implem
 * putUser (user)
     * Action Creator called to modify current user’s information
     * Send current user’s modified information
-* getUserFriend ()
-    * Action Creator called to get current user’s friends
-    * Get current user’s friend list
-* getUserFriendId (id)
+* getFriend (id)
     * Action Creator called to get specific friend’s information of current user
     * Get the information of :id if :id is friend with current user
-* postUserFriendId (id)
+* postUserSearch (email)
     * Action Creator called to add new friend of current user
     * Add friend relation of :id and current user in backend if :id is a valid user id
-* deleteUserFriendId (id)
+* getFriend ()
+    * Action Creator called to get current user’s friends and friend request list of current user
+    * Get current user’s friend list and current user's friend request list
+* getTimetableFriend (id)
+    * Action Creator called to get friend's timetable
+    * Get selected friend's timetable from :id if :id is a valid timetable
+* deleteFriend (id)
     * Action Creator called to delete a friend of current user
     * Delete friend relation if :id and current user in backend if :id is current user’s friend
-* getUserFriendRequest ()
-    * Action Creator called to get friend request list of current user
-    * Get current user’s friend request list
-* postUserFriendRequest (id)
+* receiveFriend (id)
     * Action Creator called to add new friend request to current user
     * Add friend request from :id to current user in backend if :id is a valid user id
-* deleteUserFriendRequest (id)
+* rejectFriend (id)
+    * Action Creator called to delete a friend request from current user
+    * Delete friend request from :id from current user in backend if :id sent a friend request
+* cancelFriend (id)
     * Action Creator called to delete a friend request to current user
     * Delete friend request from :id to current user in backend if :id sent a friend request
 * getPrefTime ()
@@ -146,15 +149,36 @@ This diagram only presents the **containers and components that have been implem
 * putPrefCourse (course)
     * Action Creator called to modify current user’s course preference
     * Send current user’s modified preferred / unpreferred course list
-* getTimetable () 
+* getTimetable (id)
+    * Action Creator called to get current user’s timetable
+    * Get current user’s timetable from :id if :id is valid timetable id
+* editTimetable (id, title)
+    * Action Creator called to edit timetable
+    * Change the title of timetable from :id if :id is valid timetable id
+* getTimetables ()
     * Action Creator called to get current user’s timetables
     * Get current user’s all timetables as list
 * postTimetable ()
     * Action Creator called to add new timetable to current user
     * Add an empty timetable to current user in backend
+* postMainTimetable ()
+    * Action Creator called to change main timetable of current user
+    * Change main timetable id of current user
+* deleteTimetable (id)
+    * Action Creator called to delete user's timetable 
+    * Delete timetable from :id in backend which is valid timetable and not main timetable
 * getMainTimetable ()
     * Action Creator called to get current user’s main timetable
     * Get current user’s main timetable
+* getRecommend ()
+    * Action Creator called to get recommend of current users with constraint about recommendation
+    * Get recommendation about user's timetable
+* editConstraints (constraints)
+    * Action Creator called to edit constraints about recommendation of user
+    * Change constraints about recommendation of user
+* putConstraints (constraints)
+    * Action Creator called to put constraints about recommendation of user
+    * Change constraints about recommendation of user
 * putMainTimetable (timetable)
     * Action Creator called to change current user’s main timetable
     * Send current user’s new main timetable, and apply it at backend
@@ -164,9 +188,30 @@ This diagram only presents the **containers and components that have been implem
 * putTimetableId (id, timetable)
     * Action Creator called to change current user’s specific timetable
     * Send timetable and change timetable :id to received timetable in backend
-* getCourse (criteria)
-    * Action Creator called to search courses which meet criteria (required in search function)
-    * Get courses which meet criteria as list
+* getCourses (start, end, criteria)
+    * Action Creator called to search courses which meet criteria (required in search function) from start to end
+    * Get courses which meet criteria as list from start to end from backend
+* setCourses (start, end, criteria) // needed to checked
+    * Action Creator called to search courses which meet criteria (required in search function) from start to end
+    * Get courses which meet criteria as list from start to end from backend
+* editCourse (id, values)
+    * Action Creator called to change course with values
+    * Change course of :id which is valid course with values in backend
+* deleteCourse (id)
+    * Action Creator called to delete course
+    * Delete course of :id which is valid course in backend
+* postCourse (timetable_id, course_id)
+    * Action Creator called to add course to timetable
+    * Add course from :id which is valid course to timetable from :id which is valid timetable in backend
+* postCustomCourse (timetable_id, course)
+    * Action Creator called to add custom course to timetable
+    * Add custom course to timetable from :id which is valid timetable in backend
+* postCourseTemp (course)
+    * Action Creator called to add temporary course to user's timetable
+    * Add temporary course to timetable in frontend
+* deleteCourseTemp (course)
+    * Action Creator called to delete temporary course to user's timetable
+    * delete temporary course to timetable in frontend
 
 ### Reducer
 
