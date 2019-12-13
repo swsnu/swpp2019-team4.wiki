@@ -166,16 +166,15 @@ This diagram only presents the **containers and components that have been implem
   * handleCreditMax(value) : 
   * handleMajorMin(value) : 
   * handleMajorMax(value) : 
-* RecommendCourse : 
-  * componentDidMount() : 
-  * segmentToString(weekday, startTime) : 
-  * scrollHandler(scrollTop) : 
-  * onSearchToggle() : 
-  * changeTab(tab) : 
-  * courseElement(course) : 
-  * searchOnChange(event, type) : 
-  * search() : 
-  * enterKey() : 
+* RecommendCourse : can give scores to courses
+  * componentDidMount() : calls functions that get data for initial view
+  * segmentToString(weekday, startTime) : returns string of week day and start time
+  * scrollHandler(scrollTop) : handler for scrolling down. calls API when more courses should be shown
+  * changeTab(tab) : handler for changing tabs between rated courses tab and unrated courses tab
+  * courseElement(course) : returns element shows each course
+  * searchOnChange(event, type) : handler for searchbar change
+  * search() : handle searching and change view with search result
+  * enterKey() : handle to check valid key is pressed
 * RecommendResult : 
   * componentDidMount() : 
   * changeview(newcourses) : 
