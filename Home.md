@@ -9,3 +9,5 @@
 [Model (Lucidchart)](https://www.lucidchart.com/documents/edit/e115f72a-052f-4571-94e3-108b3fba929e/0_0)
 
 [UI (figma)](https://www.figma.com/file/H8ibh4kwaq1bsrzQwJZDnH/ASSA?node-id=0%3A1)
+
+[Poster](https://docs.google.com/document/d/1CQT09KlRhiBQTZxUxVpbF5rrwF1QyBRYiTZLiblIQx4/edit?usp=sharing)
