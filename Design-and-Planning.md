@@ -183,10 +183,8 @@ This diagram only presents the **containers and components that have been implem
   * handleColor(index) : 
   * handleFill(xIndex, yIndex, force) : 
 * TimetableRecommend : Outer space for recommendation page
-  * componentDidMount() : 
   * handleLogout() : log out handler
-  * handleValid(value) : 
-  * handleTimePref(value) : 
+  * handleValid(value) : change state when validity is changed
   * movePage(offset) : handler for moving page in recommendation page.
 * Verify : Shows when email is sent during sign up
   * gotoLogin() : redirect to login page
