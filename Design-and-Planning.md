@@ -64,12 +64,13 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
     - if the user clicks create-empty-timetable-button, then empty timetable created and shown on time-table table.
     - if the user clicks delete-current-timetable-button and timetable is more than two, then current timetable is deleted and shows next timetable. if representative timetable has deleted then next timetable becomes representative timetable.
     - if the user clicks course-search-button, then user can see searched courses.
+    - if the user clicks a course in timetable(or course in current course list), user can see pop up with course detail and can change course's color, time, position.
     - if the user clicks timetable-recommend-button, then user navigate to Timetable Recommendation Page.
     - if the user clicks timetable-title, then user can edit name of the timetable.
 9. Timetable Recommendation Page
     - User can receive timetable recommendation by setting some information.
     - There are two pages which get information from users, and there is a page which make timetable for user
-    - This page will get ‘time that user doesn’t want to have classes’, ‘minimum, maximum credits that user want to take’, ‘courses that user wants to take’, ‘course that user doesn’t want to take’.
+    - This page will get ‘time that user doesn’t want to have classes’, ‘minimum, maximum credits that user want to take(as total and as major)’, ‘courses that user wants to take, and user's preference’.
     - After the user inputs required information, recommended timetables made by machine learning will be shown in this page.
     - User can save recommended timetables to his/her own timetable list.
 
