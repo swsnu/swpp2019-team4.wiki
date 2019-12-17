@@ -17,7 +17,7 @@ Server get queries from client, and nginx manage queries whether they are fronte
 This image shows a ERD(Entity Relation Diagram) of the model. For each entity, primary and foreign keys are on the left, fields are on the middle and types are on the right.
 ### View
 #### UI / UX
-![](https://github.com/swsnu/swpp2019-team4/blob/master/image/UIDesign.png)
+![](https://github.com/swsnu/swpp2019-team4/blob/master/image/UIDesign2.png)
 1. Login Page
     - User will log-in on this page.
     - There are two input fields(id-input, password-input) and two buttons(login-button, signup-button).
