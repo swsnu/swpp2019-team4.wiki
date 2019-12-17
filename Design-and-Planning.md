@@ -102,10 +102,10 @@ This diagram only presents the **containers and components that have been implem
   * postCustom() : 
   * validcheck() : 
 * CourseMap : shows google map about specific course
-  * shouldComponentUpdate(nextProps) : 
-  * searchBuilding() : 
-  * updateCenter() : 
-  * reset() : 
+  * shouldComponentUpdate(nextProps) : automatically complete search results when we can confirm building by input
+  * searchBuilding() : search building by name
+  * updateCenter() : if map's position changed then update googlemap
+  * enterKey() : can search by enter
 * Datetime : 
   * componentDidMount() : 
   * componentWillUnmount() : 
