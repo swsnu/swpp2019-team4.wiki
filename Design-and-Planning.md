@@ -393,29 +393,51 @@ This diagram only presents the **containers and components that have been implem
 
 ### Reducer
 
-* manages user’s account information
-* provides user logged-in information
-* provides logged-in user’s information
-* provides users’ list
-* manages user’s timetable information
-* provides logged-in user’s timetable list 
-* provides timetable’s information
-* provides course’s information
-* manages user’s friend information
-* provides logged-in user’s friend list
-* provides logged-in user’s request list
-* provides friends’ information
-* provides search result of friends
-* provides search result of buildings
-* manages auto complete status in building search
-* provides user's recommend constraints
-* provides user's recommend time preference
-* provides list of rated courses
-* provides search result of rated courses
-* provides list of unrated courses
-* provides search result of unrated courses
-* provides user's recommended timetables
-* provides user's recently visited page number in recommendation page
+* user
+    * manages user’s account information
+    * provides user logged-in information
+    * provides logged-in user’s information
+* timetable
+    * provides user's timetable to display
+* timetable_friend
+    * provides friend's timetable to display
+* timetables
+    * provides logged-in user's timetable list
+* searched
+    * provides search complete status in management page
+* courses
+    * provides course list to display
+* friend
+    * provides list of logged-in user's friends
+* friend_send
+    * provides list of logged-in user's sent friend request
+* friend_receive
+    * provides list of logged-in user's received friend request
+* search
+    * manages user search information in friend page
+* constraints
+    * manages constraints information in recommend page
+    * provides max days per week, min/max total credit, min/max major credit information
+* time_pref_table
+    * provides time preference data in recommend page
+* rated_course
+    * provides list of rated course in recommend page
+* unrated_course
+    * provides list of unrated course in recommend page
+* changed_courses
+    * provides list of preference changed courses
+* ratedSearched
+    * provides search complete status in recommend page rated course view
+* unratedSearched
+    * provides search complete status in recommend page unrated course view
+* recommended_timetables
+    * provides user's recommended timetables
+* lastPage
+    * provides user's recently visited page number in recommendation page
+* buildingList
+    * provides building search result
+* search_auto_complete
+    * provides auto complete status in building search
 
 ### Backend API
 |Model|API|GET|POST|PUT|DELETE|PATCH
