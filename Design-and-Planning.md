@@ -1,8 +1,12 @@
 ## Document Revision History
 Design and Planning Document
+
 18/10/2019, version 1.0
+
 31/10/2019, version 1.1
+
 13/12/2019, version 1.2
+
 17/12/2019, version 1.3
 ## System Architecture
 ![](https://github.com/swsnu/swpp2019-team4/blob/master/image/System%20Architecture.png)
