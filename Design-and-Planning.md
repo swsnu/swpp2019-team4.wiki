@@ -428,26 +428,26 @@ This diagram only presents the **containers and components that have been implem
 ### Backend API
 |Model|API|GET|POST|PUT|DELETE|PATCH
 |-----|---|---|----|---|------|-----|
-|user|/signup|X|Create new user and send verification email|X|X|X|
-|user|/signin|X|Log-in ASSA and get user id|X|X|X|
-|user|/signout|Log-out ASSA|X|X|X|X|
-|user|/verify/:uid/:token|Verify and activate account|X|X|X|X|
-|user|/user|Get a user information|X|Change personal user data|X|X|
-|user_relationship|/user/friend|Get information of user's friends and friend requests|X|X|X|X|
-|user_relationship|/user/friend/:id|X|Accept a friend request|X|Delete a friend relationship|X|
-|user_relationship|/user/friend/search|X|Send a friend request from email address|X|X|X|
-|timetable|/timetable|Get all of user's timetables|Create a new timetable|X|X|X|
-|timetable|/timetable/:id|Get specific timetable|X|Change specific timetable|Delete specific timetable|X|
-|timetable|/timetable/:id/course|X|Add new course to timetable|X|X|X|
-|timetable|/timetable/:id/customCourse|X|Add new custom course to timetable|X|X|X|
-|timetable|/timetable/main/:id|X|Change main timetable|X|X|X|
-|custom_course|/customCourse/:id|X|X|Change custom course|Delete custom course|X|
-|course|/timetable/:id/course|Get courses of specific timetable|X|X|X|X|
-|course|/course|Get courses that meet criteria|X|X|X|X|
-|building|/building|Get buildings that meet criteria|X|X|X|X|
+|User|/signup|X|Create new user and send verification email|X|X|X|
+|User|/signin|X|Log-in ASSA and get user id|X|X|X|
+|User|/signout|Log-out ASSA|X|X|X|X|
+|User|/verify/:uid/:token|Verify and activate account|X|X|X|X|
+|User|/user|Get a user information|X|Change personal user data|X|X|
+|User|/user/friend|Get information of user's friends and friend requests|X|X|X|X|
+|User|/user/friend/:id|X|Accept a friend request|X|Delete a friend relationship|X|
+|User|/user/friend/search|X|Send a friend request from email address|X|X|X|
+|Timetable|/timetable|Get all of user's timetables|Create a new timetable|X|X|X|
+|Timetable|/timetable/:id|Get specific timetable|X|Change specific timetable|Delete specific timetable|X|
+|Timetable|/timetable/:id/course|X|Add new course to timetable|X|X|X|
+|Timetable|/timetable/:id/customCourse|X|Add new custom course to timetable|X|X|X|
+|Timetable|/timetable/main/:id|X|Change main timetable|X|X|X|
+|CustomCourse|/customCourse/:id|X|X|Change custom course|Delete custom course|X|
+|Course|/timetable/:id/course|Get courses of specific timetable|X|X|X|X|
+|Course|/course|Get courses that meet criteria|X|X|X|X|
+|Building|/building|Get buildings that meet criteria|X|X|X|X|
 |CoursePref|/coursepref/:id|Get user's preference of a course|X|Change user's preference of a course|Delete user's preference of a course|X|
 |TimePref|/timepref/|Get user's time preference as a table|X|Update user's time preference with a table|X|X|
-||/recommend|Get saved recommendation data|Get newly calculated recommendation data|X|Delete saved recommendation data|X|
+|RecommendCourse, RecommendTimetable|/recommend|Get saved recommendation data|Get newly calculated recommendation data|X|Delete saved recommendation data|X|
 |User|/constraints|X|X|change user's custom constraints on recommend timetable|X|X|
 |CoursePref|/coursepref/rated|get rated course preferences|X|X|X|X|
 |CoursePref|/coursepref/unrated|get unrated course preferences|X|X|X|X|
