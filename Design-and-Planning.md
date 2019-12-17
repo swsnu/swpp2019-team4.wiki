@@ -116,14 +116,12 @@ This diagram only presents the **containers and components that have been implem
   * handleBlur() : 
   * changeHour(value) : 
   * changeMinute(value) : 
-* Friend : 
-  * componentDidMount() : 
-  * componentWillUnmount() : 
+* Friend : user can send and get friend request, and can see timetable of existing friend
   * handleLogout() : log out handler
-  * handleTimetable() : 
-  * handleDeleteFriend() : 
-  * enterKey(event) : 
-  * handleSearch() : 
+  * handleTimetable(friend) : handle when view friend's timetable button is clicked. show friend's timetable
+  * handleDeleteFriend(friend) : delete friend relation with clicked friend
+  * enterKey(event) : handle when user pressed enter key
+  * handleSearch() : search user with email that user entered
 * Login : can login or sign up
   * handleLogin() : Handle login status when the signin button was pressed
   * goToSignup() : redirect user to signup page
