@@ -88,19 +88,19 @@ This diagram only presents the **containers and components that have been implem
   * toggleModal() : 
   * handleChange(infos) : 
 * CourseDetail : shows information about specific course
-  * componentDidMount() : 
-  * shouldComponentUpdate(nextProps) : 
-  * setPosition(index) : 
-  * setToProps(props) : 
-  * handlePosition(building, index) : 
-  * appendTime() : 
-  * deleteTime() : 
-  * handleWeekday(index, value) : 
-  * handleTime() : 
-  * handleColor() : 
-  * updateCourse() : 
-  * postCustom() : 
-  * validcheck() : 
+  * componentDidMount() : get times when the render begins
+  * shouldComponentUpdate(nextProps) : if course id changed then component should updated
+  * setPosition(index) : for google map, we have to save index in state
+  * setToProps(props) : add times to component's state
+  * handlePosition(building, index) : change building's information in index
+  * appendTime() : add time of course
+  * deleteTime() : delete time of course
+  * handleWeekday(index, value) : change weekday of time in course
+  * handleTime() : change start time and end time of time in course
+  * handleColor() : change color of course
+  * updateCourse() : post course with changed values to backend course data
+  * postCustom() : add course with new custom course to backend course data
+  * validcheck() : check is valid for times
 * CourseMap : shows google map about specific course
   * shouldComponentUpdate(nextProps) : automatically complete search results when we can confirm building by input
   * searchBuilding() : search building by name
