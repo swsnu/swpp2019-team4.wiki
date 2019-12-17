@@ -79,7 +79,7 @@ This diagram only presents the **containers and components that have been implem
 * Account : can change user's information likes name or department or etc.
   * componentDidMount() : 
   * componentWillUnmount() : 
-  * handleLogout() : 
+  * handleLogout() : log out handler
   * toggleModal() : 
   * handleChange(infos) : 
 * CourseDetail : shows information about specific course
@@ -95,12 +95,12 @@ This diagram only presents the **containers and components that have been implem
   * handleColor() : 
   * updateCourse() : 
   * postCustom() : 
-  * validcheck() :
+  * validcheck() : 
 * CourseMap : shows google map about specific course
-  * shouldComponentUpdate(nextProps) : automatically complete search results when we can confirm building by input
-  * searchBuilding() : search building by name
-  * updateCenter() : if map's position changed then update googlemap
-  * enterKey() : can search by enter
+  * shouldComponentUpdate(nextProps) : 
+  * searchBuilding() : 
+  * updateCenter() : 
+  * reset() : 
 * Datetime : 
   * componentDidMount() : 
   * componentWillUnmount() : 
@@ -121,7 +121,7 @@ This diagram only presents the **containers and components that have been implem
 * Friend : 
   * componentDidMount() : 
   * componentWillUnmount() : 
-  * handleLogout() : 
+  * handleLogout() : log out handler
   * handleTimetable() : 
   * handleDeleteFriend() : 
   * enterKey(event) : 
@@ -141,31 +141,29 @@ This diagram only presents the **containers and components that have been implem
   * handleSignup(infos) : 
   * goToLogin() : 
 * TimetableManagement : shows informations about timetables and can modify timetable with searched courses or modify courses in timetable
-  * componentDidMount() : 
-  * componentWillUnmount() : 
-  * handleLogout() : 
-  * postCourse(id) : 
-  * deleteCourse(id) : 
-  * deleteTimetable(id) : 
-  * show(id, title) : 
-  * createEmptyTimetable() : 
-  * showCoursesInSearch() : 
-  * showCoursesInTimetable() : 
-  * search() : 
-  * editTimetableTitle(title) : 
-  * enterKey() : 
-  * handleMouseEnter(course) : 
-  * handleMouseLeave(course) : 
-  * searchOnChange(event, type) : 
-  * onSearchToggle() : 
-  * scrollHandler(scrollTop) : 
-  * openCourseDetail(course) : 
+  * componentDidMount() : initially calls 50 courses
+  * handleLogout() : log out handler
+  * postCourse(id) : add course to timetable
+  * deleteCourse(id) : delete course from timetable
+  * deleteTimetable(id) : delete timetable
+  * show(id, title) : handle for viewing timetable changed. new timetable that user is watching becomes main timetable
+  * createEmptyTimetable() : add empty timetable to user
+  * showCoursesInSearch() : show searched courses
+  * showCoursesInTimetable() : show courses in timetable
+  * search() : search courses with data from search bar
+  * editTimetableTitle(title) : change timetable's title
+  * enterKey() : check if enter key is pressed
+  * handleMouseEnter(course) : show course temporary that user entered mouse
+  * handleMouseLeave(course) : delete course that was shown temporary
+  * searchOnChange(event, type) : handler for value changes in search bar
+  * scrollHandler(scrollTop) : check if user needs more courses (when user scrolls to the limit)
+  * openCourseDetail(course) : handle for user clicked to see course detail
 * RecommendConstraint : 
-  * handleDaysPerWeek(value) : 
-  * handleCreditMin(value) : 
-  * handleCreditMax(value) : 
-  * handleMajorMin(value) : 
-  * handleMajorMax(value) : 
+  * handleDaysPerWeek(value) : handler for "days per week" changes
+  * handleCreditMin(value) : handler for "credit min" changes
+  * handleCreditMax(value) : handler for "credit max" changes
+  * handleMajorMin(value) : handler for "major min" changes
+  * handleMajorMax(value) : handler for "major max" changes
 * RecommendCourse : can give scores to courses
   * componentDidMount() : calls functions that get data for initial view
   * segmentToString(weekday, startTime) : returns string of week day and start time
@@ -188,10 +186,10 @@ This diagram only presents the **containers and components that have been implem
   * handleFill(xIndex, yIndex, force) : 
 * TimetableRecommend : 
   * componentDidMount() : 
-  * handleLogout() : 
+  * handleLogout() : log out handler
   * handleValid(value) : 
   * handleTimePref(value) : 
-  * movePage(offset) : 
+  * movePage(offset) : handler for moving page in recommendation page.
 * Verify : 
   * componentDidMount() : 
   * componentWillUnmount() : 
