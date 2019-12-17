@@ -125,14 +125,11 @@ This diagram only presents the **containers and components that have been implem
   * enterKey(event) : 
   * handleSearch() : 
 * Login : can login or sign up
-  * componentDidMount() : Get user information from the server when the render begins.
-  * componentWillUnmount() : 
   * handleLogin() : Handle login status when the signin button was pressed
-  * goToSignup() : 
-  * enterKey() : 
+  * goToSignup() : redirect user to signup page
+  * enterKey() : handle when user pressed enter key during sign in
 * Main : shows important information such as main timetable, friends’ status, etc.
-  * componentDidMount() : Get user information from the server when the render begins
-  * gotoFriend(id) : 
+  * gotoFriend(id) : redirect to friend page and show the friend's timetable when user clicks friend
   * handleLogout() : Logout when the signin button when the signout button was pressed
 * SignUp : can sign up with with informations filled in
   * handleSignup(infos) : check validity and send email if user's input is valid
