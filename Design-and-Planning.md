@@ -189,9 +189,7 @@ This diagram only presents the **containers and components that have been implem
   * handleTimePref(value) : 
   * movePage(offset) : handler for moving page in recommendation page.
 * Verify : Shows when email is sent during sign up
-  * componentDidMount() : 
-  * componentWillUnmount() : 
-  * gotoLogin() : 
+  * gotoLogin() : redirect to login page
 
 #### Component
 
