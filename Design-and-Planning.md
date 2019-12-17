@@ -10,7 +10,7 @@ Design and Planning Document
 17/12/2019, version 1.3
 ## System Architecture
 ![](https://github.com/swsnu/swpp2019-team4/blob/image/image/System%20Architecture2.png)
-Above architecture show generalization of the entire system. Server get queries from client, and nginx manage queries whether they are frontend query or backend query. if this query is backend query then nginx pass over queries to gunicorn by socket. Gunicorn manage the backend query by django and postgresql. if this query is frontend query then nginx pass over queries to react. There are 4 components for frontend: dispatcher, store, action creators, and views. React manage the query with external apis such as google-map api.
+Above architecture show generalization of the entire system. Server get queries from client, and nginx manage queries whether they are frontend query or backend query. If this query is backend query then nginx pass over queries to gunicorn by socket. Gunicorn manage the backend query by django and postgresql. if this query is frontend query then nginx pass over queries to react. There are 4 components for frontend: dispatcher, store, action creators, and views. React manage the query with external apis such as google-map api.
 ## Design Details
 ### Model
 ![](https://github.com/swsnu/swpp2019-team4/blob/image/image/assaapp.png)
