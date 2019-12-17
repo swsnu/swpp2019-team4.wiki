@@ -289,8 +289,23 @@ This diagram only presents the **containers and components that have been implem
     * Action Creator called to get current user’s main timetable
     * Get current user’s main timetable
 * getRecommend ()
-    * Action Creator called to get recommend of current users with constraint about recommendation
-    * Get recommendation about user's timetable
+    * Action Creator called to get saved recommend data of current user
+    * Get saved recommendation data about user's timetable
+* postRecommend ()
+    * Action Creator called to request new recommend of current user with constraint about recommendation
+    * Get newly calculated recommendation about user's timetable
+* deleteRecommend ()
+    * Action Creator called to delete saved recommend data of current user
+    * Delete saved recommendation data about user's timetable
+* getLastPage ()
+    * Action Creator called to get information about what page to load in recommend page
+    * Get user's most recently visited page number of recommend page
+* putLastPage ()
+    * Action Creator called to put information about what page to load in recommend page in next visit
+    * Put user's most recently visited page number of recommend page
+* getConstraints (constraints)
+    * Action Creator called to get constraints about recommendation of user
+    * Get constraints about recommendation of user
 * editConstraints (constraints)
     * Action Creator called to edit constraints about recommendation of user
     * Change constraints about recommendation of user
@@ -330,6 +345,21 @@ This diagram only presents the **containers and components that have been implem
 * deleteCourseTemp (course)
     * Action Creator called to delete temporary course to user's timetable
     * Delete temporary course to timetable in frontend
+* putCourseprefTemp (id, score)
+    * Action Creator called to edit course preference of a course stored in reducer
+    * Edit course preference data in reducer
+* putCoursepref (id, score)
+    * Action Creator called to edit course preference of a course stored in backend
+    * Edit course preference data in backend
+* deleteCourseprefTemp (id)
+    * Action Creator called to delete course preference of a course stored in reducer
+    * Delete course preference data in reducer
+* deleteCoursepref (id, score)
+    * Action Creator called to delete course preference of a course stored in backend
+    * Delete course preference data in backend
+* getTimePref (table)
+    * Action Creator called to get timepref about recommendation to user
+    * Get time preferences in user in backend
 * putTimePref (table)
     * Action Creator called to put timepref about recommendation to user
     * Change time preferences in user in backend
@@ -345,6 +375,21 @@ This diagram only presents the **containers and components that have been implem
 * setUnratedCourse (start, end, searchValues)
     * Action Creator called to set rated courses from user about recommendation
     * change rated courses in user in backend
+* setSearchable ()
+    * Action Creator called to activate search bar in management page
+    * change activation status in reducer
+* setRatedSearchable ()
+    * Action Creator called to activate search bar in rated course preference view
+    * change activation status in reducer
+* setUnratedSearchable ()
+    * Action Creator called to activate search bar in unrated course preference view
+    * change activation status in reducer
+* searchBuildings (name)
+    * Action Creator called to get search result of buildings
+    * get a list of buildings which are matched with name
+* autoComplete ()
+    * Action Creator called to change auto complete status in reducer
+    * set auto complete status in reducer to false 
 
 ### Reducer
 
