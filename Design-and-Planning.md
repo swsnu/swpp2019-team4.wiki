@@ -436,8 +436,6 @@ This diagram only presents the **containers and components that have been implem
 |user_relationship|/user/friend|Get information of user's friends and friend requests|X|X|X|X|
 |user_relationship|/user/friend/:id|X|Accept a friend request|X|Delete a friend relationship|X|
 |user_relationship|/user/friend/search|X|Send a friend request from email address|X|X|X|
-|user_time_preference|/pref/time|Get a user's time preference|X|Change user's time preference|X|X|
-|user_course_preference|/pref/course|Get a user's course preference|X|Change user's course preference|X|X|
 |timetable|/timetable|Get all of user's timetables|Create a new timetable|X|X|X|
 |timetable|/timetable/:id|Get specific timetable|X|Change specific timetable|Delete specific timetable|X|
 |timetable|/timetable/:id/course|X|Add new course to timetable|X|X|X|
@@ -447,9 +445,9 @@ This diagram only presents the **containers and components that have been implem
 |course|/timetable/:id/course|Get courses of specific timetable|X|X|X|X|
 |course|/course|Get courses that meet criteria|X|X|X|X|
 |building|/building|Get buildings that meet criteria|X|X|X|X|
-|CoursePref|/coursepref/:id||X||X||
-|TimePref|/timepref/||X||X|X|
-||/recommend||||||
+|CoursePref|/coursepref/:id|Get user's preference of a course|X|Change user's preference of a course|Delete user's preference of a course|X|
+|TimePref|/timepref/|Get user's time preference as a table|X|Update user's time preference with a table|X|X|
+||/recommend|Get saved recommendation data|Get newly calculated recommendation data|X|Delete saved recommendation data|X|
 |User|/constraints|X|X|change user's custom constraints on recommend timetable|X|X|
 |CoursePref|/coursepref/rated|get rated course preferences|X|X|X|X|
 |CoursePref|/coursepref/unrated|get unrated course preferences|X|X|X|X|
