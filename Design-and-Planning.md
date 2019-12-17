@@ -172,9 +172,9 @@ This diagram only presents the **containers and components that have been implem
   * search() : handle searching and change view with search result
   * enterKey() : handle to check valid key is pressed
 * RecommendResult : Shows recommended timetables
-  * componentDidMount() : 
-  * changeview(newcourses) : 
-  * onClickSave() : 
+  * changeview(index) : change view with other timetable that user selected
+  * onClickSave() : handle for user clicks save button. saves timetable and shows text that timetable is saved
+  * loadTimetables() : get recommended timetable
 * RecommendTime : User can give scores to each time slots
   * mouseDownListener(event) : check flag that mouse is down
   * mouseUpListener() : check flag that mouse is up. save time preference result
