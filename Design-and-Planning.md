@@ -135,9 +135,8 @@ This diagram only presents the **containers and components that have been implem
   * gotoFriend(id) : 
   * handleLogout() : Logout when the signin button when the signout button was pressed
 * SignUp : can sign up with with informations filled in
-  * componentDidMount() : 
-  * handleSignup(infos) : 
-  * goToLogin() : 
+  * handleSignup(infos) : check validity and send email if user's input is valid
+  * goToLogin() : redirect user to login page
 * TimetableManagement : shows informations about timetables and can modify timetable with searched courses or modify courses in timetable
   * componentDidMount() : initially calls 50 courses
   * handleLogout() : log out handler
