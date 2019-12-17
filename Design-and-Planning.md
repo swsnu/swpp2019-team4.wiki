@@ -156,7 +156,7 @@ This diagram only presents the **containers and components that have been implem
   * searchOnChange(event, type) : handler for value changes in search bar
   * scrollHandler(scrollTop) : check if user needs more courses (when user scrolls to the limit)
   * openCourseDetail(course) : handle for user clicked to see course detail
-* RecommendConstraint : 
+* RecommendConstraint : user can add constraint in recommendation
   * handleDaysPerWeek(value) : handler for "days per week" changes
   * handleCreditMin(value) : handler for "credit min" changes
   * handleCreditMax(value) : handler for "credit max" changes
@@ -171,24 +171,24 @@ This diagram only presents the **containers and components that have been implem
   * searchOnChange(event, type) : handler for searchbar change
   * search() : handle searching and change view with search result
   * enterKey() : handle to check valid key is pressed
-* RecommendResult : 
+* RecommendResult : Shows recommended timetables
   * componentDidMount() : 
   * changeview(newcourses) : 
   * onClickSave() : 
-* RecommendTime : 
+* RecommendTime : User can give scores to each time slots
   * componentDidMount() : 
   * componentWillUnmount() : 
   * mouseDownListener(event) : 
   * mouseUpListener() : 
   * handleColor(index) : 
   * handleFill(xIndex, yIndex, force) : 
-* TimetableRecommend : 
+* TimetableRecommend : Outer space for recommendation page
   * componentDidMount() : 
   * handleLogout() : log out handler
   * handleValid(value) : 
   * handleTimePref(value) : 
   * movePage(offset) : handler for moving page in recommendation page.
-* Verify : 
+* Verify : Shows when email is sent during sign up
   * componentDidMount() : 
   * componentWillUnmount() : 
   * gotoLogin() : 
