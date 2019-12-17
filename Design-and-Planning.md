@@ -199,12 +199,12 @@ This diagram only presents the **containers and components that have been implem
 
 #### Component
 
-* FrontBar : 
+* FrontBar : shows a logo with the link to the login page.
 * MainPageFriendView : shows a friend list from the main page.
-* SearchBar : 
+* SearchBar : shows a search bar with filter setting panel.
 * TimeTableView : shows a timetable of user or user’s friend.
 * TopBar : shows a top bar of main page, timetable management page and friend list page.
-* CourseElement : 
+* CourseElement : shows summarized information of a course.
 
 
 ### Action
