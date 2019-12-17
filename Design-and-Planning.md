@@ -116,13 +116,6 @@ This diagram only presents the **containers and components that have been implem
   * handleBlur() : 
   * changeHour(value) : 
   * changeMinute(value) : 
-* CustomCourse : can post custom course with informations about courses filled in 
-  * resetState() : 
-  * postCustom() : 
-  * appendTime() : 
-  * deleteTime() : 
-  * handleWeekday() : 
-  * handleTime() : 
 * Friend : 
   * componentDidMount() : 
   * componentWillUnmount() : 
@@ -464,10 +457,8 @@ This diagram only presents the **containers and components that have been implem
 |course|/timetable/:id/course|Get courses of specific timetable|X|X|X|X|
 |course|/course|Get courses that meet criteria|X|X|X|X|
 |building|/building|Get buildings that meet criteria|X|X|X|X|
-|CoursePref|/coursepref||X||X|X|
 |CoursePref|/coursepref/:id||X||X||
 |TimePref|/timepref/||X||X|X|
-|TimePref|/timepref/:id||X||X||
 ||/recommend||||||
 |User|/constraints|X|X|change user's custom constraints on recommend timetable|X|X|
 |CoursePref|/coursepref/rated|get rated course preferences|X|X|X|X|
