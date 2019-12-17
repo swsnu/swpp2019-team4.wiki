@@ -303,9 +303,9 @@ This image shows a ERD(Entity Relation Diagram) of the model. For each entity, p
 * getCourses (start, end, criteria)
     * Action Creator called to search courses which meet criteria (required in search function) from start to end
     * Get courses which meet criteria as list from start to end from backend
-* setCourses (start, end, criteria) // needed to checked
+* setCourses (start, end, criteria)
     * Action Creator called to search courses which meet criteria (required in search function) from start to end
-    * Get courses which meet criteria as list from start to end from backend
+    * Clear current course search result and get courses which meet criteria as list from start to end from backend
 * editCourse (id, values)
     * Action Creator called to change course with values
     * Change course of :id which is valid course with values in backend
