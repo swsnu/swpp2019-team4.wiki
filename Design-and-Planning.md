@@ -176,12 +176,10 @@ This diagram only presents the **containers and components that have been implem
   * changeview(newcourses) : 
   * onClickSave() : 
 * RecommendTime : User can give scores to each time slots
-  * componentDidMount() : 
-  * componentWillUnmount() : 
-  * mouseDownListener(event) : 
-  * mouseUpListener() : 
-  * handleColor(index) : 
-  * handleFill(xIndex, yIndex, force) : 
+  * mouseDownListener(event) : check flag that mouse is down
+  * mouseUpListener() : check flag that mouse is up. save time preference result
+  * handleColor(index) : handle for user changing colors (preference)
+  * handleFill(xIndex, yIndex, force) : fill (xIndex, yIndex) with color
 * TimetableRecommend : Outer space for recommendation page
   * handleLogout() : log out handler
   * handleValid(value) : change state when validity is changed
