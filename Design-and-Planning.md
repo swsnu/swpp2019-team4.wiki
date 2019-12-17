@@ -15,7 +15,7 @@ Above architecture show generalization of the entire system. Server get queries 
 ### Model
 ![](https://github.com/swsnu/swpp2019-team4/blob/image/image/assaapp.png)
 ![](https://github.com/swsnu/swpp2019-team4/blob/image/image/recommend.png)
-This image shows a ERD(Entity Relation Diagram) of the model. For each entity, primary and foreign keys are on the left, fields and types are on the right.
+This image shows a ERD(Entity Relation Diagram) of the model.
 ### View
 #### UI / UX
 ![](https://github.com/swsnu/swpp2019-team4/blob/image/image/UIDesign2.png)
