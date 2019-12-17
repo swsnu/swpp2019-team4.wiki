@@ -82,11 +82,9 @@ This diagram only presents the **containers and components that have been implem
 #### Container
 
 * Account : can change user's information likes name or department or etc.
-  * componentDidMount() : 
-  * componentWillUnmount() : 
   * handleLogout() : log out handler
-  * toggleModal() : 
-  * handleChange(infos) : 
+  * toggleModal() : handle for pop up closing
+  * handleChange(infos) : check validity when user changes input values and change invalid value message
 * CourseDetail : shows information about specific course
   * componentDidMount() : get times when the render begins
   * shouldComponentUpdate(nextProps) : if course id changed then component should updated
@@ -106,16 +104,14 @@ This diagram only presents the **containers and components that have been implem
   * searchBuilding() : search building by name
   * updateCenter() : if map's position changed then update googlemap
   * enterKey() : can search by enter
-* Datetime : 
-  * componentDidMount() : 
-  * componentWillUnmount() : 
-  * shouldComponentUpdate(nextProps) : 
-  * clickListener() : 
-  * toggleDropdown() : 
-  * handleChange(str) : 
-  * handleBlur() : 
-  * changeHour(value) : 
-  * changeMinute(value) : 
+* Datetime : user can see and change time from 00:00 to 23:59
+  * shouldComponentUpdate(nextProps) : handle when props value is changed
+  * clickListener() : close toggle when user clicks
+  * toggleDropdown() : change toggle status when user clicks
+  * handleChange(str) : handle for inner value changes
+  * handleBlur() : change value when inputs are changed
+  * changeHour(value) : handle for user changes hour with button
+  * changeMinute(value) : handle for user changes minute with button
 * Friend : user can send and get friend request, and can see timetable of existing friend
   * handleLogout() : log out handler
   * handleTimetable(friend) : handle when view friend's timetable button is clicked. show friend's timetable
