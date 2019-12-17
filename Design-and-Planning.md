@@ -393,21 +393,29 @@ This diagram only presents the **containers and components that have been implem
 
 ### Reducer
 
-* UserReducer
-    * manages user’s account information
-    * provides user logged-in information
-    * provides logged-in user’s information
-    * provides users’ list
-* TimeTableReducer
-    * manages user’s timetable information
-    * provides logged-in user’s timetable list 
-    * provides timetable’s information
-    * provides course’s information
-* FriendReducer
-    * manages user’s friend information
-    * provides logged-in user’s friend list
-    * provides logged-in user’s request list
-    * provides friends’ information
+* manages user’s account information
+* provides user logged-in information
+* provides logged-in user’s information
+* provides users’ list
+* manages user’s timetable information
+* provides logged-in user’s timetable list 
+* provides timetable’s information
+* provides course’s information
+* manages user’s friend information
+* provides logged-in user’s friend list
+* provides logged-in user’s request list
+* provides friends’ information
+* provides search result of friends
+* provides search result of buildings
+* manages auto complete status in building search
+* provides user's recommend constraints
+* provides user's recommend time preference
+* provides list of rated courses
+* provides search result of rated courses
+* provides list of unrated courses
+* provides search result of unrated courses
+* provides user's recommended timetables
+* provides user's recently visited page number in recommendation page
 
 ### Backend API
 |Model|API|GET|POST|PUT|DELETE|PATCH
