@@ -17,8 +17,9 @@ Above architecture show generalization of the entire system. There are 4 compone
 Server get queries from client, and nginx manage queries whether they are frontend query or backend query. if this query is backend query then nginx pass over queries to gunicorn by socket. Gunicorn manage the backend query by django and postgresql. if this query is frontend query then nginx pass over queries to react. React manage the query with external apis such as google-map api.
 ## Design Details
 ### Model
-![](https://github.com/swsnu/swpp2019-team4/blob/image/image/Model.png)
-This image shows a ERD(Entity Relation Diagram) of the model. For each entity, primary and foreign keys are on the left, fields are on the middle and types are on the right.
+![](https://github.com/swsnu/swpp2019-team4/blob/image/image/assaapp.png)
+![](https://github.com/swsnu/swpp2019-team4/blob/image/image/recommend.png)
+This image shows a ERD(Entity Relation Diagram) of the model. For each entity, primary and foreign keys are on the left, fields and types are on the right.
 ### View
 #### UI / UX
 ![](https://github.com/swsnu/swpp2019-team4/blob/image/image/UIDesign2.png)
